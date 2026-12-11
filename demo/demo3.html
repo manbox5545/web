@@ -1,184 +1,1727 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mpoxel Foods | Seller Registration</title>
-<style>
-  :root{--ink:#172033;--muted:#647084;--line:#dce2eb;--brand:#176b50;--brand2:#0d4f3b;--bg:#f4f7f6;--card:#fff;--bad:#a52828;--good:#176b50}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-  .wrap{max-width:900px;margin:0 auto;padding:24px 16px 48px}
-  .brand{display:flex;align-items:center;gap:12px;margin-bottom:20px}
-  .logo{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--brand);color:white;font-weight:900;font-size:19px}
-  .brand strong{display:block;font-size:21px;letter-spacing:-.4px}
-  .brand span{color:var(--muted);font-size:13px}
-  .hero{background:linear-gradient(135deg,#124d3b,#20825f);color:#fff;padding:26px;border-radius:20px;margin-bottom:20px}
-  .hero h1{margin:0 0 7px;font-size:clamp(25px,4vw,36px);line-height:1.15}
-  .hero p{margin:0;color:#e2f3ec;max-width:650px}
-  .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 5px 20px #1a2a3810}
-  h2{font-size:18px;margin:0 0 16px}
-  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-  label{display:block;font-weight:650;font-size:14px;margin-bottom:6px}
-  input,select,textarea{width:100%;border:1px solid #cbd4df;border-radius:10px;padding:12px 13px;background:#fff;color:var(--ink);font:inherit;min-height:46px}
-  textarea{min-height:92px;resize:vertical}
-  input:focus,select:focus,textarea:focus{outline:3px solid #176b5020;border-color:var(--brand)}
-  .hint{color:var(--muted);font-size:12px;margin-top:5px}
-  .checkrow{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
-  .checkrow input{width:18px;height:18px;min-height:18px;margin-top:3px;flex:0 0 auto}
-  .checkrow label{font-weight:500;margin:0}
-  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-  button{border:0;border-radius:11px;padding:12px 18px;font:700 15px inherit;cursor:pointer;min-height:46px}
-  .primary{background:var(--brand);color:white}.primary:hover{background:var(--brand2)}
-  .secondary{background:#e9eef1;color:var(--ink)}
-  .status{display:none;padding:14px 16px;border-radius:12px;margin-top:16px;font-weight:650}
-  .status.good{display:block;background:#e8f6ee;color:#155c3d;border:1px solid #b5e0c7}
-  .status.bad{display:block;background:#fff0f0;color:#8c2020;border:1px solid #efc3c3}
-  #copy{display:none}
-  .copy-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:2px solid var(--brand);padding-bottom:14px;margin-bottom:16px}
-  .copy-head h2{margin:0;color:var(--brand);font-size:24px}
-  .copy-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
-  .pill{display:inline-block;border-radius:999px;padding:5px 10px;background:#e8f6ee;color:#155c3d;font-size:12px;font-weight:800}
-  .copy-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .datum{border-bottom:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}
-  .datum small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
-  .datum strong{font-size:14px;white-space:pre-wrap}
-  .notice{font-size:12px;color:var(--muted);margin-top:14px}
-  footer{text-align:center;color:var(--muted);font-size:12px;padding:16px}
-  @media(max-width:640px){.grid,.copy-grid{grid-template-columns:1fr}.panel{padding:17px}.hero{padding:22px}.copy-head{display:block}.copy-head .pill{margin-top:12px}}
-  @media print{
-    body{background:#fff}.wrap{max-width:none;padding:0}.brand,.hero,#formPanel,#eligibilityPanel,.screen-actions,footer{display:none!important}
-    #copy{display:block!important;border:0;box-shadow:none;margin:0;padding:0}
-    .panel{border:0;box-shadow:none;padding:0}
-    .copy-head{margin-top:0}
-    @page{size:A4;margin:16mm}
-  }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharti Creatives | Bespoke Interior Studio & E-Commerce — Kankarbagh, Patna</title>
+  <meta name="description" content="Bharti Creatives led by Mr. Priyatosh in Kankarbagh, Patna. Shop 3D wallpapers, wooden & vinyl flooring, 3D wall painting, and turnkey interior packages across Bihar & Jharkhand." />
+
+  <!-- Google Fonts: Cormorant Garamond (Luxury Editorial) & Plus Jakarta Sans (Clean Modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF8F5',
+            sand: '#F2EFE9',
+            stoneBorder: '#E5DFD5',
+            charcoal: '#18181B',
+            charcoalSoft: '#27272A',
+            brass: '#A38254',
+            brassDark: '#8A6B41',
+            whatsapp: '#25D366',
+            whatsappDark: '#1EBE5D',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          borderRadius: {
+            '2xl': '1rem',
+            '3xl': '1.5rem',
+            '4xl': '2rem',
+          },
+          boxShadow: {
+            'soft': '0 22px 50px -15px rgba(24, 24, 27, 0.07)',
+            'card': '0 10px 30px -10px rgba(24, 24, 27, 0.05)',
+            'glass': '0 16px 40px -10px rgba(24, 24, 27, 0.12)',
+            'waGlow': '0 12px 30px -6px rgba(37, 211, 102, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #18181B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Ultra-Refined Transparent Blurry Glassmorphism Navbar */
+    .glass-nav-pill {
+      background: rgba(250, 248, 245, 0.72);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(229, 223, 213, 0.85);
+      box-shadow: 0 10px 35px -12px rgba(24, 24, 27, 0.08);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .glass-nav-pill.scrolled {
+      background: rgba(250, 248, 245, 0.88);
+      box-shadow: 0 16px 40px -12px rgba(24, 24, 27, 0.12);
+    }
+
+    .glass-panel {
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+    }
+
+    .glass-dark {
+      background: rgba(24, 24, 27, 0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+
+    .product-card {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 48px -16px rgba(24, 24, 27, 0.1);
+      border-color: #A38254;
+    }
+
+    .product-card:hover .product-img {
+      transform: scale(1.06);
+    }
+
+    .product-img {
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      70% { transform: scale(1.38); opacity: 0; }
+      100% { transform: scale(1.38); opacity: 0; }
+    }
+
+    .wa-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #25D366;
+      z-index: -1;
+      animation: pulseRing 2.5s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* Custom subtle scrollbars */
+    .custom-scroll::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: rgba(163, 130, 84, 0.35);
+      border-radius: 9999px;
+    }
+  </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="brand">
-    <div class="logo">MF</div>
-    <div><strong>Mpoxel Foods</strong><span>Seller onboarding · Registration form</span></div>
-  </div>
-  <section class="hero">
-    <h1>Register as a seller</h1>
-    <p>Share your details and the items you want to list on Mpoxel Foods. This form checks the information you enter and creates a printable application copy.</p>
-  </section>
+<body class="antialiased selection:bg-brass/20 selection:text-charcoal pb-20 lg:pb-0">
 
-  <form id="sellerForm">
-    <section class="panel" id="formPanel">
-      <h2>1. Seller details</h2>
-      <div class="grid">
-        <div><label for="fullName">Full name *</label><input id="fullName" name="fullName" autocomplete="name" required maxlength="100" placeholder="Name as known to Mpoxel Foods"></div>
-        <div><label for="shopName">Shop / seller name *</label><input id="shopName" name="shopName" required maxlength="100" placeholder="Name customers will see"></div>
-        <div><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" inputmode="tel" required placeholder="10-digit mobile number" maxlength="15"></div>
-        <div><label for="email">Email (optional)</label><input id="email" name="email" type="email" maxlength="120" placeholder="you@example.com"></div>
-        <div><label for="sellerType">Seller type *</label><select id="sellerType" name="sellerType" required><option value="">Choose one</option><option>Individual seller</option><option>Home-based business</option><option>Registered business</option><option>Local shop</option></select></div>
-        <div><label for="ageConfirm">Age eligibility *</label><select id="ageConfirm" name="ageConfirm" required><option value="">Choose one</option><option value="yes">I am 18 years or older</option><option value="no">I am under 18</option></select></div>
+  <!-- ===================================================================== -->
+  <!-- TOAST NOTIFICATION BANNER                                             -->
+  <!-- ===================================================================== -->
+  <div id="toast-container" class="fixed top-24 right-4 sm:right-6 z-[70] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ===================================================================== -->
+  <!-- TRANSPARENT BLURRY GLASSMORPHISM FLOATING PILL NAVBAR                 -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-3 sm:top-4 left-0 right-0 z-50 px-3 sm:px-6 lg:px-8">
+    <div id="glass-navbar" class="glass-nav-pill max-w-7xl mx-auto rounded-full px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-2">
+      
+      <!-- Brand Identity -->
+      <a href="#home" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-charcoal text-alabaster flex items-center justify-center shadow-sm group-hover:bg-brass transition-colors duration-300">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18" />
+            <path d="M5 21V7l7-4 7 4v14" />
+            <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif text-lg sm:text-2xl font-bold tracking-tight text-charcoal block leading-none">
+            BHARTI CREATIVES
+          </span>
+          <span class="text-[9px] sm:text-[10px] uppercase tracking-[0.22em] text-brass font-bold mt-0.5 block">
+            Patna • Est. 2017
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-charcoal/80">
+        <a href="#studio" class="hover:text-brass transition-colors">Studio</a>
+        <a href="#catalog" class="hover:text-brass transition-colors">E-Commerce Catalog</a>
+        <a href="#estimator" class="hover:text-brass transition-colors">Room Estimator</a>
+        <a href="#reviews" class="hover:text-brass transition-colors">Reviews</a>
+        <a href="#visit" class="hover:text-brass transition-colors">Kankarbagh</a>
+      </nav>
+
+      <!-- Right Action Controls: Sign In / Account + Order Bag + WhatsApp -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        
+        <!-- Interactive Sign-In / Client Account Button -->
+        <div class="relative" id="auth-nav-wrapper">
+          <button
+            id="open-signin-btn"
+            type="button"
+            class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full bg-white/85 hover:bg-sand border border-stoneBorder text-xs font-semibold text-charcoal transition-all shadow-sm"
+          >
+            <svg class="w-4 h-4 text-brass" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+            </svg>
+            <span id="auth-btn-label">Sign In</span>
+          </button>
+
+          <!-- Signed-In VIP Dropdown Menu -->
+          <div id="account-dropdown" class="hidden absolute right-0 mt-3 w-64 glass-panel rounded-3xl border border-stoneBorder shadow-glass p-4 space-y-3 z-50">
+            <div class="pb-2.5 border-b border-stoneBorder">
+              <div class="flex items-center justify-between">
+                <span id="dropdown-user-name" class="text-sm font-bold text-charcoal">Aarav Sharma</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brass/15 text-brass">VIP Client</span>
+              </div>
+              <p id="dropdown-user-contact" class="text-xs text-charcoal/60 mt-0.5">Patna, Bihar</p>
+            </div>
+            <div class="space-y-1 text-xs font-medium text-charcoal/80">
+              <button type="button" onclick="openCartDrawer(); closeAccountDropdown();" class="w-full text-left px-3 py-2 rounded-2xl hover:bg-sand flex items-center justify-between">
+                <span>My Order Bag</span>
+                <span id="dropdown-cart-count" class="font-bold text-brass">0 items</span>
+              </button>
+              <button type="button" onclick="openAiDrawer(); closeAccountDropdown();" class="w-full text-left px-3 py-2 rounded-2xl hover:bg-sand flex items-center justify-between">
+                <span>AI Design Concierge</span>
+                <span class="text-brass">Ask →</span>
+              </button>
+              <button type="button" onclick="showToast('Saved wishlist synced to your VIP profile.'); closeAccountDropdown();" class="w-full text-left px-3 py-2 rounded-2xl hover:bg-sand flex items-center justify-between">
+                <span>Saved Room Estimates</span>
+                <span id="dropdown-wishlist-count" class="font-bold text-charcoal">2</span>
+              </button>
+            </div>
+            <div class="pt-2 border-t border-stoneBorder">
+              <button
+                id="signout-btn"
+                type="button"
+                class="w-full py-2 px-3 rounded-2xl bg-charcoal/5 hover:bg-red-50 text-charcoal hover:text-red-600 text-xs font-semibold transition-colors"
+              >
+                Sign Out
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Bag / Shopping Cart Button -->
+        <button
+          id="open-cart-btn"
+          type="button"
+          aria-label="Open Order Bag"
+          class="relative inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white/85 hover:bg-sand border border-stoneBorder text-charcoal transition-all shadow-sm"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span id="cart-badge" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-brass text-white text-[11px] font-bold flex items-center justify-center shadow-sm">
+            0
+          </span>
+        </button>
+
+        <!-- Direct WhatsApp Pill Button (Desktop/Tablet) -->
+        <a
+          href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%20(Mr.%20Priyatosh)%2C%20I%20would%20like%20to%20inquire%20about%20interior%20products%20%26%20design%20services."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden md:inline-flex items-center gap-2 bg-charcoal hover:bg-brass text-alabaster text-xs font-semibold px-4 py-2.5 rounded-full transition-all duration-300 shadow-sm"
+        >
+          <svg class="w-4 h-4 text-whatsapp fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+          </svg>
+          <span>+91 93341 21740</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle Navigation"
+          class="lg:hidden w-10 h-10 rounded-full bg-white/85 border border-stoneBorder flex items-center justify-center text-charcoal hover:bg-sand transition-colors"
+        >
+          <svg id="menu-open-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-close-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
       </div>
-      <div style="margin-top:15px"><label for="address">Pickup / business address *</label><textarea id="address" name="address" required maxlength="400" placeholder="Enter the address used for seller coordination"></textarea></div>
-    </section>
-
-    <section class="panel" id="itemsPanel">
-      <h2>2. Items you want to sell</h2>
-      <div class="grid">
-        <div><label for="category">Main item category *</label><select id="category" name="category" required><option value="">Choose a category</option><option>Packaged food</option><option>Fresh / homemade food</option><option>Clothing and accessories</option><option>Home and lifestyle</option><option>Electronics and accessories</option><option>Digital products / services</option><option>Other permitted items</option></select></div>
-        <div><label for="itemCount">Approximate number of listings *</label><select id="itemCount" name="itemCount" required><option value="">Choose a range</option><option>1–5</option><option>6–20</option><option>21–50</option><option>More than 50</option></select></div>
-      </div>
-      <div style="margin-top:15px"><label for="itemDetails">Describe your items *</label><textarea id="itemDetails" name="itemDetails" required maxlength="800" placeholder="What will you sell? Mention any important details."></textarea></div>
-      <div class="grid" style="margin-top:15px">
-        <div><label for="fulfilment">How will orders be prepared / packed? *</label><select id="fulfilment" name="fulfilment" required><option value="">Choose one</option><option>Ready stock</option><option>Made / prepared after order</option><option>Digital delivery</option><option>Mixed</option></select></div>
-        <div><label for="delivery">Order handover method *</label><select id="delivery" name="delivery" required><option value="">Choose one</option><option>Customer pickup / society reception</option><option>Seller can arrange delivery</option><option>Coordinate with Mpoxel Foods</option><option>Digital delivery</option></select></div>
-      </div>
-    </section>
-
-    <section class="panel">
-      <h2>3. Seller declarations</h2>
-      <p class="hint">No document upload is requested here. These declarations are used for an initial eligibility check only.</p>
-      <div class="checkrow"><input id="ownItems" type="checkbox" required><label for="ownItems">I own these items or have permission to sell them, and the information I provided is accurate. *</label></div>
-      <div class="checkrow"><input id="legalItems" type="checkbox" required><label for="legalItems">I will not list illegal, counterfeit, unsafe, or otherwise prohibited items. I understand that food listings must comply with applicable food-safety requirements. *</label></div>
-      <div class="checkrow"><input id="policies" type="checkbox" required><label for="policies">I agree to follow Mpoxel Foods’ seller, pricing, order-fulfilment, returns, and customer-service rules as communicated to me. *</label></div>
-      <div class="checkrow"><input id="review" type="checkbox" required><label for="review">I understand that passing this form’s check is not final approval; Mpoxel Foods may review the application and confirm seller eligibility separately. *</label></div>
-      <div class="actions"><button class="primary" type="submit">Check eligibility & create copy</button><button class="secondary" type="reset">Clear form</button></div>
-      <div id="status" class="status" role="status" aria-live="polite"></div>
-    </section>
-  </form>
-
-  <section class="panel" id="copy" aria-live="polite">
-    <div class="copy-head">
-      <div><h2>Mpoxel Foods</h2><p>Seller Registration Application Copy</p><p id="applicationMeta"></p></div>
-      <span id="eligibilityPill" class="pill">INITIAL CHECK</span>
     </div>
-    <div id="copySummary" style="margin-bottom:12px"></div>
-    <div class="copy-grid" id="copyGrid"></div>
-    <p class="notice">This copy is generated in this browser and is not proof of final seller approval. Form data is not sent to a server or saved by this page. Keep this copy private because it contains contact and address details.</p>
-    <div class="actions screen-actions"><button type="button" class="primary" onclick="window.print()">Print / Save as PDF</button><button type="button" class="secondary" onclick="downloadCopy()">Download text copy</button><button type="button" class="secondary" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to form</button></div>
-  </section>
-  <footer>Mpoxel Foods · Seller Registration</footer>
-</div>
-<script>
-const form = document.getElementById('sellerForm');
-const statusBox = document.getElementById('status');
-let latestCopyText = '';
 
-function val(id){ return document.getElementById(id).value.trim(); }
-function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function setStatus(message, good){statusBox.className='status '+(good?'good':'bad');statusBox.textContent=message;}
-function makeRef(){
-  const d=new Date();
-  const date=d.getFullYear().toString()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
-  const rand=Math.random().toString(36).slice(2,7).toUpperCase();
-  return 'MF-'+date+'-'+rand;
-}
-form.addEventListener('submit', function(e){
-  e.preventDefault();
-  if(!form.reportValidity()) return;
-  const phone=val('phone').replace(/[^\d+]/g,'');
-  const digits=phone.replace(/\D/g,'');
-  if(digits.length<10 || digits.length>13){setStatus('Please enter a valid mobile number (10–13 digits, including country code if needed).',false);document.getElementById('phone').focus();return;}
-  const reasons=[];
-  if(val('ageConfirm')!=='yes') reasons.push('Seller must be 18 or older to register independently.');
-  if(!document.getElementById('ownItems').checked) reasons.push('Confirm ownership or permission to sell the items.');
-  if(!document.getElementById('legalItems').checked) reasons.push('Accept the permitted-items and applicable compliance declaration.');
-  if(!document.getElementById('policies').checked) reasons.push('Accept the seller rules.');
-  if(!document.getElementById('review').checked) reasons.push('Acknowledge that final approval requires a separate review.');
-  const eligible=reasons.length===0;
-  const ref=makeRef();
-  const now=new Date().toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'});
-  const fields=[
-    ['Application reference',ref],['Full name',val('fullName')],['Seller / shop name',val('shopName')],
-    ['Mobile number',val('phone')],['Email',val('email')||'Not provided'],['Seller type',val('sellerType')],
-    ['Age declaration',val('ageConfirm')==='yes'?'18 or older':'Under 18'],['Pickup / business address',val('address')],
-    ['Main category',val('category')],['Approximate listing count',val('itemCount')],['Item description',val('itemDetails')],
-    ['Preparation / fulfilment',val('fulfilment')],['Order handover',val('delivery')],
-    ['Ownership declaration',document.getElementById('ownItems').checked?'Accepted':'Not accepted'],
-    ['Permitted items declaration',document.getElementById('legalItems').checked?'Accepted':'Not accepted'],
-    ['Seller rules',document.getElementById('policies').checked?'Accepted':'Not accepted'],
-    ['Separate review acknowledgement',document.getElementById('review').checked?'Accepted':'Not accepted'],
-    ['Generated at',now]
-  ];
-  document.getElementById('applicationMeta').textContent='Reference: '+ref+' · Generated: '+now;
-  const pill=document.getElementById('eligibilityPill');
-  pill.textContent=eligible?'INITIAL CHECK PASSED':'NOT ELIGIBLE YET';
-  pill.style.background=eligible?'#e8f6ee':'#fff0f0';
-  pill.style.color=eligible?'#155c3d':'#8c2020';
-  document.getElementById('copySummary').innerHTML=eligible
-    ?'<strong>Initial eligibility check passed.</strong> This means the required form fields and declarations are complete. Final seller approval is still pending review.'
-    :'<strong>Initial eligibility check not passed.</strong><ul>'+reasons.map(r=>'<li>'+escapeHTML(r)+'</li>').join('')+'</ul>';
-  document.getElementById('copyGrid').innerHTML=fields.map(([k,v])=>'<div class="datum"><small>'+escapeHTML(k)+'</small><strong>'+escapeHTML(v)+'</strong></div>').join('');
-  latestCopyText='MPOXEL FOODS\\nSELLER REGISTRATION APPLICATION COPY\\n'+fields.map(([k,v])=>k+': '+v).join('\\n')+'\\n\\nInitial check: '+(eligible?'PASSED — final approval pending':'NOT ELIGIBLE YET')+(reasons.length?'\\nReasons: '+reasons.join('; '):'');
-  document.getElementById('copy').style.display='block';
-  setStatus(eligible?'Initial check passed. Your printable application copy has been created below.':'Application copy created, but the initial eligibility check did not pass. See the reasons in the copy below.',eligible);
-  document.getElementById('copy').scrollIntoView({behavior:'smooth',block:'start'});
-});
-form.addEventListener('reset',()=>{statusBox.className='status';statusBox.textContent='';document.getElementById('copy').style.display='none';});
-function downloadCopy(){
-  if(!latestCopyText)return;
-  const blob=new Blob([latestCopyText],{type:'text/plain;charset=utf-8'});
-  const url=URL.createObjectURL(blob);const a=document.createElement('a');
-  a.href=url;a.download='mpoxel-foods-seller-application.txt';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
-}
-</script>
+    <!-- Mobile Dropdown Glass Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-2 glass-panel rounded-3xl border border-stoneBorder p-4 shadow-glass space-y-1.5">
+      <a href="#studio" class="mobile-link block px-4 py-2.5 rounded-2xl text-sm font-semibold text-charcoal hover:bg-sand">Studio & Leadership</a>
+      <a href="#catalog" class="mobile-link block px-4 py-2.5 rounded-2xl text-sm font-semibold text-charcoal hover:bg-sand">E-Commerce Material Catalog</a>
+      <a href="#estimator" class="mobile-link block px-4 py-2.5 rounded-2xl text-sm font-semibold text-charcoal hover:bg-sand">Interactive Room Estimator</a>
+      <a href="#reviews" class="mobile-link block px-4 py-2.5 rounded-2xl text-sm font-semibold text-charcoal hover:bg-sand">Client Ratings (4.7★)</a>
+      <a href="#visit" class="mobile-link block px-4 py-2.5 rounded-2xl text-sm font-semibold text-charcoal hover:bg-sand">Kankarbagh Studios</a>
+      <div class="pt-2 grid grid-cols-2 gap-2">
+        <button type="button" onclick="openAiDrawer(); closeMobileMenu();" class="py-3 px-4 rounded-2xl bg-charcoal text-alabaster text-xs font-semibold flex items-center justify-center gap-1.5">
+          <span>✨ AI Concierge</span>
+        </button>
+        <a
+          href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20interior%20design%20%26%20materials."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="py-3 px-4 rounded-2xl bg-whatsapp text-white text-xs font-semibold flex items-center justify-center gap-1.5"
+        >
+          <span>WhatsApp Us</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- EDITORIAL HERO SECTION                                                -->
+  <!-- ===================================================================== -->
+  <section id="home" class="pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Typography & Actions -->
+        <div class="lg:col-span-6 space-y-6 sm:space-y-7">
+          <div class="inline-flex flex-wrap items-center gap-2 px-4 py-2 rounded-full bg-sand border border-stoneBorder text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-charcoal/85">
+            <span class="w-2 h-2 rounded-full bg-brass"></span>
+            <span>4.7★ Justdial (129+ Reviews) • Kankarbagh, Patna</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal leading-[1.07] tracking-tight">
+            Architectural Elegance & <span class="italic text-brass">Curated</span> Interior Materials.
+          </h1>
+
+          <p class="text-base sm:text-lg text-charcoal/75 leading-relaxed max-w-xl">
+            Guided by proprietor <strong class="text-charcoal font-semibold">Mr. Priyatosh</strong> since 2017, <strong class="text-charcoal font-semibold">Bharti Creatives</strong> blends bespoke turnkey interior design with direct online ordering for 3D wallpapers, wooden & SPC flooring, wall art, and modular spaces across <strong class="text-charcoal font-semibold">Bihar & Jharkhand</strong>.
+          </p>
+
+          <!-- Primary CTA Cluster -->
+          <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 pt-1">
+            <a
+              href="#catalog"
+              class="inline-flex items-center justify-center gap-2.5 bg-charcoal hover:bg-brass text-alabaster font-semibold px-6 py-4 rounded-full transition-all duration-300 shadow-soft text-sm sm:text-base"
+            >
+              <span>Explore E-Commerce Catalog</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              onclick="openAiDrawer()"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-sand text-charcoal font-semibold px-6 py-4 rounded-full border border-stoneBorder transition-all duration-300 text-sm sm:text-base shadow-sm"
+            >
+              <span class="text-brass">✦</span>
+              <span>Ask AI Design Concierge</span>
+            </button>
+
+            <a
+              href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20book%20a%20consultation%20in%20Patna."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappDark text-white font-semibold px-6 py-4 rounded-full shadow-waGlow transition-all duration-300 text-sm sm:text-base"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+              </svg>
+              <span>WhatsApp +91 93341 21740</span>
+            </a>
+          </div>
+
+          <!-- Verified Credentials Strip -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-3">
+            <div class="bg-white/80 rounded-3xl p-4 border border-stoneBorder">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-charcoal">4.7★</div>
+              <div class="text-[11px] sm:text-xs text-charcoal/65 font-medium mt-0.5">129+ Justdial Ratings</div>
+            </div>
+            <div class="bg-white/80 rounded-3xl p-4 border border-stoneBorder">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-charcoal">4.5★</div>
+              <div class="text-[11px] sm:text-xs text-charcoal/65 font-medium mt-0.5">IndiaMART Verified</div>
+            </div>
+            <div class="bg-white/80 rounded-3xl p-4 border border-stoneBorder">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-charcoal">10+ Yrs</div>
+              <div class="text-[11px] sm:text-xs text-charcoal/65 font-medium mt-0.5">Bihar & Jharkhand</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Composition -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative rounded-4xl overflow-hidden shadow-soft border border-stoneBorder bg-charcoal aspect-[4/4.2]">
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+              alt="Luxury residential interior architecture by Bharti Creatives Patna"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x950/27272A/FAF8F5?text=Bharti+Creatives+Patna';"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-transparent to-transparent"></div>
+
+            <!-- Floating Glass Info Pill -->
+            <div class="absolute bottom-5 left-5 right-5 bg-white/85 backdrop-blur-xl rounded-3xl p-4 sm:p-5 border border-white/70 shadow-glass flex items-center justify-between gap-4">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-brass block">GST Registered • 10AKLPP8804E1ZB</span>
+                <p class="text-sm sm:text-base font-bold text-charcoal mt-0.5">Gokul Plaza & Housing Colony, Kankarbagh</p>
+                <p class="text-xs text-charcoal/70">Mon – Sat • Studio Opens 11:00 AM</p>
+              </div>
+              <button
+                type="button"
+                onclick="openAiDrawer()"
+                class="shrink-0 px-4 py-2.5 rounded-2xl bg-charcoal hover:bg-brass text-alabaster text-xs font-semibold transition-colors"
+              >
+                AI Help →
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- STUDIO LEGACY & VERIFIED BUSINESS PROFILE                             -->
+  <!-- ===================================================================== -->
+  <section id="studio" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-sand/70 border-y border-stoneBorder">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">The Studio & Leadership</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal leading-tight">
+            Trusted Craftsmanship Led by Mr. Priyatosh.
+          </h2>
+          <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed">
+            Established in 2017 with nearly a decade of hands-on industry experience, <strong class="text-charcoal">Bharti Creatives</strong> is a premier interior architecture and surface-decor supplier headquartered in <strong class="text-charcoal">Kankarbagh, Patna</strong>.
+          </p>
+          <p class="text-sm text-charcoal/70 leading-relaxed">
+            From residential flats, modular kitchens, and POP false ceilings to corporate offices, retail showrooms, restaurants, salons, hotels, and hospitals across Bihar & Jharkhand, every project is backed by 3D modeling, transparent pricing, and disciplined delivery.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-alabaster rounded-3xl p-6 border border-stoneBorder">
+            <span class="text-xs font-bold uppercase tracking-wider text-brass">Flagship Showroom</span>
+            <h3 class="font-serif text-xl font-semibold text-charcoal mt-1">Gokul Plaza, Kankarbagh</h3>
+            <p class="text-xs text-charcoal/70 mt-2 leading-relaxed">
+              Shop No. 4 & 5, Gokul Plaza, Kankarbagh Main Road, Patna, Bihar — Live wallpaper, flooring & modular samples.
+            </p>
+          </div>
+          <div class="bg-alabaster rounded-3xl p-6 border border-stoneBorder">
+            <span class="text-xs font-bold uppercase tracking-wider text-brass">Head Office</span>
+            <h3 class="font-serif text-xl font-semibold text-charcoal mt-1">Housing Colony Studio</h3>
+            <p class="text-xs text-charcoal/70 mt-2 leading-relaxed">
+              C/9, Housing Colony (Back of V-Mart), Kankarbagh, Patna - 800020, Bihar • Open Mon–Sat from 11:00 AM.
+            </p>
+          </div>
+          <div class="bg-alabaster rounded-3xl p-6 border border-stoneBorder">
+            <span class="text-xs font-bold uppercase tracking-wider text-brass">Verified Compliance</span>
+            <h3 class="font-serif text-xl font-semibold text-charcoal mt-1">GSTIN: 10AKLPP8804E1ZB</h3>
+            <p class="text-xs text-charcoal/70 mt-2 leading-relaxed">
+              Verified IndiaMART supplier (4.5★) & Justdial top-rated partner (4.7★ across 129+ client ratings).
+            </p>
+          </div>
+          <div class="bg-alabaster rounded-3xl p-6 border border-stoneBorder">
+            <span class="text-xs font-bold uppercase tracking-wider text-brass">Regional Execution</span>
+            <h3 class="font-serif text-xl font-semibold text-charcoal mt-1">Bihar & Jharkhand</h3>
+            <p class="text-xs text-charcoal/70 mt-2 leading-relaxed">
+              Doorstep material dispatch, on-site laser measurement, and turnkey civil + interior contracting.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- E-COMMERCE MATERIAL & TURNKEY CATALOG                                 -->
+  <!-- ===================================================================== -->
+  <section id="catalog" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Section Header & Category Filter Pills -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div class="space-y-3 max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Architectural Storefront</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal">
+            E-Commerce Surfaces & Turnkey Packages
+          </h2>
+          <p class="text-sm sm:text-base text-charcoal/70">
+            Select your required square footage or rolls, add items to your order bag, or send an instant itemized order directly to WhatsApp (<strong class="text-charcoal">+91 93341 21740</strong>).
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2" id="catalog-filters">
+          <button type="button" data-cat="all" class="cat-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-charcoal text-alabaster transition-all">
+            All Products (8)
+          </button>
+          <button type="button" data-cat="Wallpapers" class="cat-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-white border border-stoneBorder text-charcoal hover:bg-sand transition-all">
+            Wallpapers
+          </button>
+          <button type="button" data-cat="Flooring" class="cat-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-white border border-stoneBorder text-charcoal hover:bg-sand transition-all">
+            Flooring & Turf
+          </button>
+          <button type="button" data-cat="Wall Art & Paint" class="cat-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-white border border-stoneBorder text-charcoal hover:bg-sand transition-all">
+            Wall Art & Paint
+          </button>
+          <button type="button" data-cat="Turnkey Packages" class="cat-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-white border border-stoneBorder text-charcoal hover:bg-sand transition-all">
+            Turnkey Packages
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Product Grid (Rendered via JS for Clean State & Quantity Controls) -->
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7"></div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE ROOM COST & SQ.FT ESTIMATOR                               -->
+  <!-- ===================================================================== -->
+  <section id="estimator" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-charcoal text-alabaster rounded-[2.5rem] sm:rounded-[3.5rem] mx-2 sm:mx-4 lg:mx-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Controls -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Instant Space Calculator</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-white">
+              Interactive Room Cost & Sq.Ft Estimator
+            </h2>
+            <p class="text-sm text-white/70">
+              Enter your room dimensions and choose a surface or turnkey finish to calculate live material requirements and add directly to your order bag.
+            </p>
+          </div>
+
+          <div class="bg-charcoalSoft rounded-4xl p-6 sm:p-8 border border-white/10 space-y-6">
+            <!-- Room Type Pills -->
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-white/70 mb-3">1. Select Space Type</label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="est-room-pills">
+                <button type="button" data-room="Living Room" class="est-room-btn py-2.5 px-3 rounded-2xl text-xs font-semibold bg-brass text-white transition-all">Living Room</button>
+                <button type="button" data-room="Bedroom" class="est-room-btn py-2.5 px-3 rounded-2xl text-xs font-semibold bg-white/10 text-white/80 hover:bg-white/15 transition-all">Bedroom</button>
+                <button type="button" data-room="Modular Kitchen" class="est-room-btn py-2.5 px-3 rounded-2xl text-xs font-semibold bg-white/10 text-white/80 hover:bg-white/15 transition-all">Kitchen</button>
+                <button type="button" data-room="Office / Showroom" class="est-room-btn py-2.5 px-3 rounded-2xl text-xs font-semibold bg-white/10 text-white/80 hover:bg-white/15 transition-all">Office / Shop</button>
+              </div>
+            </div>
+
+            <!-- Dimensions -->
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="est-length" class="block text-xs font-semibold uppercase tracking-wider text-white/70 mb-2">Length (ft)</label>
+                <input
+                  type="number"
+                  id="est-length"
+                  min="4"
+                  max="200"
+                  value="14"
+                  class="w-full px-4 py-3 rounded-2xl bg-charcoal border border-white/15 text-white text-sm font-semibold focus:outline-none focus:border-brass"
+                />
+              </div>
+              <div>
+                <label for="est-width" class="block text-xs font-semibold uppercase tracking-wider text-white/70 mb-2">Width (ft)</label>
+                <input
+                  type="number"
+                  id="est-width"
+                  min="4"
+                  max="200"
+                  value="12"
+                  class="w-full px-4 py-3 rounded-2xl bg-charcoal border border-white/15 text-white text-sm font-semibold focus:outline-none focus:border-brass"
+                />
+              </div>
+            </div>
+
+            <!-- Material / Finish Selection -->
+            <div>
+              <label for="est-material" class="block text-xs font-semibold uppercase tracking-wider text-white/70 mb-2">2. Select Surface or Turnkey Finish</label>
+              <select
+                id="est-material"
+                class="w-full px-4 py-3.5 rounded-2xl bg-charcoal border border-white/15 text-white text-sm font-medium focus:outline-none focus:border-brass"
+              >
+                <option value="2">3D Customized Mural Wallpaper — ₹120 / sq.ft</option>
+                <option value="3">LVT / SPC Luxury Vinyl Plank Flooring — ₹95 / sq.ft</option>
+                <option value="5">Engineered Wooden Plank Flooring — ₹125 / sq.ft</option>
+                <option value="6">High-Density Artificial Turf Grass — ₹125 / sq.ft</option>
+                <option value="7">3D Textured Wall Painting & Stencil Art — ₹150 / sq.ft</option>
+                <option value="8">Turnkey Apartment / Flat Interior Package — ₹1,500 / sq.ft</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Live Quote Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-alabaster text-charcoal rounded-4xl p-7 sm:p-8 border border-stoneBorder shadow-glass space-y-6">
+            <div class="flex items-center justify-between border-b border-stoneBorder pb-4">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-brass">Live Estimate Summary</span>
+                <h3 id="est-summary-title" class="font-serif text-2xl font-semibold text-charcoal mt-0.5">Living Room Project</h3>
+              </div>
+              <div class="px-3.5 py-1.5 rounded-full bg-sand text-xs font-bold text-charcoal">
+                <span id="est-total-sqft">168</span> sq.ft
+              </div>
+            </div>
+
+            <div class="space-y-2.5 text-sm">
+              <div class="flex justify-between text-charcoal/75">
+                <span>Selected Specification</span>
+                <span id="est-mat-name" class="font-semibold text-charcoal text-right max-w-[60%]">3D Customized Mural Wallpaper</span>
+              </div>
+              <div class="flex justify-between text-charcoal/75">
+                <span>Unit Rate</span>
+                <span id="est-unit-rate" class="font-semibold text-charcoal">₹120 / sq.ft</span>
+              </div>
+              <div class="flex justify-between text-charcoal/75">
+                <span>On-Site Patna Laser Measurement</span>
+                <span class="font-semibold text-emerald-700">Complimentary</span>
+              </div>
+            </div>
+
+            <div class="bg-sand rounded-3xl p-5 flex items-baseline justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-charcoal/70">Estimated Total</span>
+              <span id="est-total-cost" class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">₹20,160</span>
+            </div>
+
+            <div class="space-y-3 pt-1">
+              <button
+                type="button"
+                id="est-add-cart-btn"
+                class="w-full py-3.5 px-5 rounded-full bg-charcoal hover:bg-brass text-alabaster font-semibold text-sm transition-colors flex items-center justify-center gap-2"
+              >
+                <span>Add Estimated Quantity to Order Bag</span>
+              </button>
+              <button
+                type="button"
+                id="est-wa-btn"
+                class="w-full py-3.5 px-5 rounded-full bg-whatsapp hover:bg-whatsappDark text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2"
+              >
+                <span>Send Estimate to WhatsApp (+91 93341 21740)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VERIFIED CLIENT TESTIMONIALS & STUDIO LOCATIONS                       -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-12 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Verified Reviews</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal">
+          Rated 4.7★ Across 129+ Patna & Bihar Projects
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-4xl p-7 border border-stoneBorder shadow-card space-y-4">
+          <div class="text-brass text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-charcoal/80 leading-relaxed italic">
+            "Mr. Priyatosh guided us from 3D visualization to final handover of our 3BHK flat in Kankarbagh. Their modular kitchen finish, POP ceiling lighting, and timely delivery were outstanding."
+          </p>
+          <div class="pt-3 border-t border-stoneBorder flex items-center justify-between">
+            <div>
+              <div class="text-sm font-bold text-charcoal">Ankit Verma</div>
+              <div class="text-xs text-charcoal/60">Kankarbagh, Patna</div>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-sand text-brass">Turnkey Flat</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-4xl p-7 border border-stoneBorder shadow-card space-y-4">
+          <div class="text-brass text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-charcoal/80 leading-relaxed italic">
+            "Ordered 3D customized wallpapers and SPC wooden plank flooring for our showroom. Installation was clean, moisture-proof, and completed right on schedule."
+          </p>
+          <div class="pt-3 border-t border-stoneBorder flex items-center justify-between">
+            <div>
+              <div class="text-sm font-bold text-charcoal">Sneha Singh</div>
+              <div class="text-xs text-charcoal/60">Boring Road, Patna</div>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-sand text-brass">3D Wall & Floor</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-4xl p-7 border border-stoneBorder shadow-card space-y-4">
+          <div class="text-brass text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-charcoal/80 leading-relaxed italic">
+            "Very professional commercial interior team. They handled our restaurant and lounge interiors with creative 3D wall art and durable PVC flooring at honest rates."
+          </p>
+          <div class="pt-3 border-t border-stoneBorder flex items-center justify-between">
+            <div>
+              <div class="text-sm font-bold text-charcoal">Rakesh Kumar</div>
+              <div class="text-xs text-charcoal/60">Patna • Commercial</div>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-sand text-brass">Hospitality</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER & STUDIO LOCATIONS                                             -->
+  <!-- ===================================================================== -->
+  <footer id="visit" class="bg-charcoal text-alabaster pt-16 pb-24 lg:pb-14 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        
+        <div class="lg:col-span-4 space-y-4">
+          <div class="font-serif text-3xl font-bold text-white tracking-tight">BHARTI CREATIVES</div>
+          <p class="text-sm text-white/70 leading-relaxed">
+            Bespoke residential & commercial interior architecture and surface-decor e-commerce led by <strong class="text-white">Mr. Priyatosh</strong>. Serving Patna, Bihar & Jharkhand since 2017.
+          </p>
+          <div class="text-xs text-white/60 space-y-1">
+            <p><strong class="text-white/85">GSTIN:</strong> 10AKLPP8804E1ZB</p>
+            <p><strong class="text-white/85">Hours:</strong> Mon – Sat • Opens at 11:00 AM</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 space-y-2.5">
+          <span class="text-xs font-bold uppercase tracking-widest text-brass">Showroom & Head Office</span>
+          <h3 class="font-serif text-xl font-semibold text-white">Kankarbagh, Patna - 800020</h3>
+          <p class="text-sm text-white/75 leading-relaxed">
+            <strong class="text-white">Showroom:</strong> Shop No. 4 & 5, Gokul Plaza, Kankarbagh Main Road, Patna<br />
+            <strong class="text-white">Head Office:</strong> C/9, Housing Colony (Back of V-Mart), Kankarbagh, Patna - 800020, Bihar
+          </p>
+          <a
+            href="https://maps.google.com/?q=Gokul+Plaza+Kankarbagh+Main+Road+Patna+Bihar"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block text-xs font-semibold text-brass hover:underline pt-1"
+          >
+            Open in Google Maps →
+          </a>
+        </div>
+
+        <div class="lg:col-span-4 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-brass">Direct Studio Desk</span>
+          <h3 class="font-serif text-xl font-semibold text-white">Order or Book a Site Visit</h3>
+          <p class="text-sm text-white/75">
+            Instant support for material pricing, 3D renders, and Kankarbagh studio visits.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20book%20a%20site%20visit%20or%20place%20an%20order."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsappDark text-white text-xs font-semibold px-5 py-3 rounded-full transition-colors"
+            >
+              <span>WhatsApp: +91 93341 21740</span>
+            </a>
+            <button
+              type="button"
+              onclick="openAiDrawer()"
+              class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold px-5 py-3 rounded-full transition-colors"
+            >
+              <span>✦ AI Concierge</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/55">
+        <p>© <span id="footer-year"></span> Bharti Creatives, Kankarbagh, Patna. All rights reserved.</p>
+        <p>Proprietor: Mr. Priyatosh • Direct Line: <a href="tel:+919334121740" class="text-white hover:text-brass">+91 93341 21740</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING AI DESIGN & ORDER ASSISTANT (BOTTOM-LEFT — ZERO COLLISION)   -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-20 lg:bottom-6 left-4 sm:left-6 z-50">
+    <button
+      id="ai-floating-trigger"
+      type="button"
+      onclick="toggleAiDrawer()"
+      aria-label="Open AI Design & Order Assistant"
+      class="group flex items-center gap-2.5 bg-charcoal/95 hover:bg-brass text-alabaster px-4 sm:px-5 py-3 sm:py-3.5 rounded-full shadow-glass border border-white/15 backdrop-blur-xl transition-all duration-300"
+    >
+      <span class="w-2.5 h-2.5 rounded-full bg-brass group-hover:bg-white animate-pulse"></span>
+      <span class="text-xs sm:text-sm font-semibold tracking-wide">AI Design Concierge</span>
+    </button>
+  </div>
+
+  <!-- AI Concierge Slide-Up Glass Chat Window -->
+  <div
+    id="ai-chat-window"
+    class="hidden fixed bottom-36 lg:bottom-24 left-3 right-3 sm:left-6 sm:right-auto sm:w-[410px] max-h-[72vh] glass-panel rounded-4xl border border-stoneBorder shadow-glass z-[60] flex flex-col overflow-hidden"
+  >
+    <!-- AI Header -->
+    <div class="bg-charcoal text-alabaster px-5 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-brass text-white flex items-center justify-center font-serif font-bold text-lg">
+          ✦
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-white leading-tight">Bharti AI Studio Assistant</h3>
+          <p class="text-[11px] text-white/70">Smart Recommendations & Instant Ordering</p>
+        </div>
+      </div>
+      <button type="button" onclick="closeAiDrawer()" class="p-2 rounded-full hover:bg-white/10 text-white/80 hover:text-white">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Chat Messages Feed -->
+    <div id="ai-messages" class="flex-1 overflow-y-auto custom-scroll p-4 space-y-3.5 text-xs sm:text-sm bg-alabaster/70 min-h-[250px] max-h-[340px]">
+      <!-- Initial Greeting injected via JS -->
+    </div>
+
+    <!-- Quick Action Prompt Chips -->
+    <div class="px-3.5 py-2.5 bg-sand/90 border-t border-stoneBorder flex gap-1.5 overflow-x-auto custom-scroll">
+      <button type="button" onclick="sendQuickPrompt('Recommend wallpaper for living room')" class="shrink-0 px-3 py-1.5 rounded-full bg-white border border-stoneBorder text-[11px] font-semibold text-charcoal hover:border-brass transition-colors">
+        🖼️ Living Room Wallpaper
+      </button>
+      <button type="button" onclick="sendQuickPrompt('Calculate flooring for 12x15 ft room')" class="shrink-0 px-3 py-1.5 rounded-full bg-white border border-stoneBorder text-[11px] font-semibold text-charcoal hover:border-brass transition-colors">
+        📐 12×15 ft Flooring Cost
+      </button>
+      <button type="button" onclick="sendQuickPrompt('Add 3D Wallpaper to my cart')" class="shrink-0 px-3 py-1.5 rounded-full bg-white border border-stoneBorder text-[11px] font-semibold text-charcoal hover:border-brass transition-colors">
+        🛍️ Add 3D Wallpaper
+      </button>
+      <button type="button" onclick="sendQuickPrompt('Book Kankarbagh site visit')" class="shrink-0 px-3 py-1.5 rounded-full bg-white border border-stoneBorder text-[11px] font-semibold text-charcoal hover:border-brass transition-colors">
+        📍 Kankarbagh Visit
+      </button>
+      <button type="button" onclick="sendQuickPrompt('Send my order to WhatsApp')" class="shrink-0 px-3 py-1.5 rounded-full bg-whatsapp/15 border border-whatsapp/30 text-[11px] font-semibold text-emerald-800 hover:bg-whatsapp/25 transition-colors">
+        💬 Checkout WhatsApp
+      </button>
+    </div>
+
+    <!-- Chat Input Box -->
+    <form id="ai-chat-form" class="p-3 bg-white border-t border-stoneBorder flex items-center gap-2">
+      <input
+        type="text"
+        id="ai-user-input"
+        placeholder="Ask about wallpapers, flooring, room size..."
+        class="flex-1 px-4 py-2.5 rounded-full bg-alabaster border border-stoneBorder text-xs sm:text-sm text-charcoal focus:outline-none focus:border-brass"
+      />
+      <button
+        type="submit"
+        aria-label="Send Message"
+        class="w-10 h-10 rounded-full bg-charcoal hover:bg-brass text-white flex items-center justify-center shrink-0 transition-colors"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING WHATSAPP BUTTON (BOTTOM-RIGHT)                               -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-20 lg:bottom-6 right-4 sm:right-6 z-50 flex items-center gap-3 group">
+    <a
+      href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20interior%20design%20%26%20products."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="hidden xl:inline-flex items-center gap-2 bg-charcoal/95 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg border border-white/10"
+    >
+      <span class="w-2 h-2 rounded-full bg-whatsapp animate-pulse"></span>
+      <span>Chat on WhatsApp</span>
+    </a>
+
+    <a
+      href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20interior%20design%20%26%20products."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp Bharti Creatives"
+      class="wa-pulse relative w-13 h-13 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-whatsapp hover:bg-whatsappDark text-white flex items-center justify-center shadow-waGlow transition-transform duration-300 hover:scale-105"
+    >
+      <svg class="w-6 h-6 sm:w-7 sm:h-7 fill-current" viewBox="0 0 24 24">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MOBILE BOTTOM THUMB-REACH NAVIGATION BAR                              -->
+  <!-- ===================================================================== -->
+  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-40 glass-panel border-t border-stoneBorder px-2 py-2 flex items-center justify-around">
+    <a href="#catalog" class="flex flex-col items-center gap-0.5 text-[10px] font-semibold text-charcoal/80 hover:text-brass px-2 py-1">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+      </svg>
+      <span>Catalog</span>
+    </a>
+    <a href="#estimator" class="flex flex-col items-center gap-0.5 text-[10px] font-semibold text-charcoal/80 hover:text-brass px-2 py-1">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+      </svg>
+      <span>Estimator</span>
+    </a>
+    <button type="button" onclick="openAiDrawer()" class="flex flex-col items-center gap-0.5 text-[10px] font-bold text-brass px-2 py-1">
+      <span class="text-base leading-none">✦</span>
+      <span>AI Concierge</span>
+    </button>
+    <button type="button" onclick="openCartDrawer()" class="relative flex flex-col items-center gap-0.5 text-[10px] font-semibold text-charcoal/80 hover:text-brass px-2 py-1">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+      </svg>
+      <span>Bag (<span id="mobile-nav-cart-count">0</span>)</span>
+    </button>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OVER SHOPPING BAG & WHATSAPP CHECKOUT DRAWER                    -->
+  <!-- ===================================================================== -->
+  <div id="cart-backdrop" class="hidden fixed inset-0 bg-charcoal/50 backdrop-blur-sm z-[65]" onclick="closeCartDrawer()"></div>
+  <aside
+    id="cart-drawer"
+    class="fixed top-0 right-0 bottom-0 w-full max-w-md glass-panel border-l border-stoneBorder shadow-glass z-[70] transform translate-x-full transition-transform duration-300 flex flex-col"
+  >
+    <!-- Drawer Header -->
+    <div class="px-6 py-5 border-b border-stoneBorder flex items-center justify-between bg-white/80">
+      <div>
+        <h2 class="font-serif text-2xl font-bold text-charcoal">Your Order Bag</h2>
+        <p class="text-xs text-charcoal/65">Direct Studio Dispatch • Kankarbagh, Patna</p>
+      </div>
+      <button type="button" onclick="closeCartDrawer()" class="w-9 h-9 rounded-full bg-sand hover:bg-charcoal hover:text-white flex items-center justify-center transition-colors">
+        ✕
+      </button>
+    </div>
+
+    <!-- Drawer Items List -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto custom-scroll p-6 space-y-4"></div>
+
+    <!-- Drawer Summary & WhatsApp Checkout -->
+    <div class="p-6 border-t border-stoneBorder bg-white/90 space-y-4">
+      <label class="flex items-center justify-between p-3.5 rounded-2xl bg-sand/80 border border-stoneBorder cursor-pointer">
+        <div class="text-xs">
+          <span class="font-bold text-charcoal block">Include Patna Site Measurement Visit</span>
+          <span class="text-charcoal/65">On-site laser measurement & sample book review</span>
+        </div>
+        <input type="checkbox" id="site-visit-checkbox" checked class="w-4 h-4 accent-brass rounded" />
+      </label>
+
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-charcoal/70">
+          <span>Material Subtotal</span>
+          <span id="cart-subtotal" class="font-semibold text-charcoal">₹0</span>
+        </div>
+        <div class="flex justify-between text-charcoal/70">
+          <span>Site Measurement Fee</span>
+          <span class="font-semibold text-emerald-700">FREE</span>
+        </div>
+        <div class="flex justify-between text-base font-bold text-charcoal pt-2 border-t border-stoneBorder">
+          <span>Estimated Payable</span>
+          <span id="cart-total" class="font-serif text-2xl">₹0</span>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        id="checkout-whatsapp-btn"
+        class="w-full py-4 px-5 rounded-full bg-whatsapp hover:bg-whatsappDark text-white font-semibold text-sm shadow-waGlow transition-all flex items-center justify-center gap-2.5"
+      >
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+        </svg>
+        <span>Send Complete Order to WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- SIGN-IN / CLIENT ACCOUNT MODAL                                        -->
+  <!-- ===================================================================== -->
+  <div id="signin-modal" class="hidden fixed inset-0 z-[75] flex items-center justify-center p-4 bg-charcoal/55 backdrop-blur-sm">
+    <div class="glass-panel w-full max-w-md rounded-4xl border border-stoneBorder shadow-glass p-7 sm:p-8 relative space-y-6">
+      <button type="button" onclick="closeSignInModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-sand hover:bg-charcoal hover:text-white flex items-center justify-center text-xs transition-colors">
+        ✕
+      </button>
+
+      <div class="space-y-1.5">
+        <span class="text-[11px] font-bold uppercase tracking-widest text-brass">Client Portal</span>
+        <h3 class="font-serif text-3xl font-bold text-charcoal">Welcome to Bharti Creatives</h3>
+        <p class="text-xs text-charcoal/70">Sign in to save room estimates, sync your order bag, and unlock VIP Patna consultation priority.</p>
+      </div>
+
+      <!-- One-Click Demo VIP Account Button -->
+      <button
+        type="button"
+        id="demo-login-btn"
+        class="w-full py-3.5 px-5 rounded-full bg-brass hover:bg-brassDark text-white font-semibold text-sm shadow-sm transition-all flex items-center justify-center gap-2"
+      >
+        <span>✦ Continue with Demo VIP Client Account</span>
+      </button>
+
+      <div class="relative flex items-center justify-center">
+        <div class="border-t border-stoneBorder w-full"></div>
+        <span class="bg-alabaster px-3 text-[11px] uppercase tracking-wider text-charcoal/50 font-semibold">or sign in with details</span>
+        <div class="border-t border-stoneBorder w-full"></div>
+      </div>
+
+      <!-- Custom Name / Phone Sign-In Form -->
+      <form id="custom-signin-form" class="space-y-4">
+        <div>
+          <label for="signin-name" class="block text-xs font-semibold text-charcoal/75 mb-1.5">Full Name</label>
+          <input
+            type="text"
+            id="signin-name"
+            required
+            placeholder="e.g., Priya Verma"
+            class="w-full px-4 py-3 rounded-2xl bg-white border border-stoneBorder text-sm text-charcoal focus:outline-none focus:border-brass"
+          />
+        </div>
+        <div>
+          <label for="signin-contact" class="block text-xs font-semibold text-charcoal/75 mb-1.5">Phone Number or Email</label>
+          <input
+            type="text"
+            id="signin-contact"
+            required
+            placeholder="e.g., +91 98350 XXXXX"
+            class="w-full px-4 py-3 rounded-2xl bg-white border border-stoneBorder text-sm text-charcoal focus:outline-none focus:border-brass"
+          />
+        </div>
+        <button
+          type="submit"
+          class="w-full py-3.5 px-5 rounded-full bg-charcoal hover:bg-brass text-alabaster font-semibold text-sm transition-colors"
+        >
+          Sign In to Studio Account
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION STATE & INTERACTIVE LOGIC                                 -->
+  <!-- ===================================================================== -->
+  <script>
+    // Verified Bharti Creatives Product & Service Catalog
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Royal European Non-Woven Wallpaper Roll",
+        category: "Wallpapers",
+        price: 3500,
+        unit: "Roll",
+        defaultQty: 2,
+        step: 1,
+        specs: "50 sq.ft/roll • Korean/European • Washable",
+        image: "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 2,
+        name: "3D Customized Mural Wallpaper",
+        category: "Wallpapers",
+        price: 120,
+        unit: "sq.ft",
+        defaultQty: 100,
+        step: 10,
+        specs: "Custom Digital Print • Matte & Moisture-Proof",
+        image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 3,
+        name: "LVT / SPC Luxury Vinyl Plank Flooring",
+        category: "Flooring",
+        price: 95,
+        unit: "sq.ft",
+        defaultQty: 150,
+        step: 25,
+        specs: "100% Waterproof • Anti-Scratch • Home & Office",
+        image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 4,
+        name: "Heavy-Duty PVC Designer Flooring",
+        category: "Flooring",
+        price: 95,
+        unit: "sq.ft",
+        defaultQty: 150,
+        step: 25,
+        specs: "Seamless On-Site Installation • High Traffic",
+        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 5,
+        name: "Engineered Wooden Plank Flooring",
+        category: "Flooring",
+        price: 125,
+        unit: "sq.ft",
+        defaultQty: 150,
+        step: 25,
+        specs: "Warm Oak/Walnut Texture • Acoustic Underlay",
+        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 6,
+        name: "High-Density Artificial Turf Grass Flooring",
+        category: "Flooring",
+        price: 125,
+        unit: "sq.ft",
+        defaultQty: 100,
+        step: 20,
+        specs: "UV-Stabilized • Balcony, Terrace & Lawn Grade",
+        image: "https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 7,
+        name: "3D Textured Wall Painting & Stencil Art",
+        category: "Wall Art & Paint",
+        price: 150,
+        unit: "sq.ft",
+        defaultQty: 80,
+        step: 10,
+        specs: "Includes Material + Master Artisan Execution",
+        image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: 8,
+        name: "Turnkey Apartment / Flat Interior Package",
+        category: "Turnkey Packages",
+        price: 1500,
+        unit: "sq.ft",
+        defaultQty: 1000,
+        step: 100,
+        specs: "3D Modeling, Modular Kitchen, POP Ceiling & Furniture",
+        image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+      }
+    ];
+
+    // Persistent Application State
+    let cart = [];
+    let currentUser = null;
+    let activeCategory = 'all';
+    let selectedEstRoom = 'Living Room';
+
+    // Format INR Currency
+    function formatINR(amount) {
+      return '₹' + Number(amount).toLocaleString('en-IN');
+    }
+
+    // Toast Feedback Helper
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'bg-charcoal text-alabaster text-xs font-semibold px-4 py-3 rounded-2xl shadow-glass border border-white/10 flex items-center gap-2 transition-all duration-300';
+      toast.innerHTML = `<span class="text-brass">✦</span><span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-6px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 2600);
+    }
+
+    // =========================================================================
+    // 1. RENDER E-COMMERCE CATALOG
+    // =========================================================================
+    function renderProducts() {
+      const grid = document.getElementById('product-grid');
+      const filtered = activeCategory === 'all'
+        ? PRODUCTS
+        : PRODUCTS.filter(p => p.category === activeCategory);
+
+      grid.innerHTML = filtered.map(product => `
+        <div class="product-card bg-white rounded-4xl border border-stoneBorder shadow-card overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] bg-sand overflow-hidden">
+              <img
+                src="${product.image}"
+                alt="${product.name}"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/F2EFE9/18181B?text=${encodeURIComponent(product.category)}';"
+                class="product-img w-full h-full object-cover"
+              />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider text-charcoal shadow-sm">
+                ${product.category}
+              </span>
+            </div>
+
+            <div class="p-5 pb-3 space-y-2">
+              <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug">
+                ${product.name}
+              </h3>
+              <p class="text-xs text-charcoal/65 leading-relaxed">
+                ${product.specs}
+              </p>
+              <div class="pt-1 flex items-baseline gap-1.5">
+                <span class="font-serif text-2xl font-bold text-charcoal">${formatINR(product.price)}</span>
+                <span class="text-xs font-medium text-charcoal/60">/ ${product.unit}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 pt-2 space-y-2.5">
+            <!-- Quantity Selector -->
+            <div class="flex items-center justify-between bg-alabaster rounded-2xl px-3 py-2 border border-stoneBorder">
+              <span class="text-[11px] font-semibold text-charcoal/70">Qty (${product.unit}):</span>
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  onclick="adjustCardQty(${product.id}, -${product.step})"
+                  class="w-7 h-7 rounded-full bg-white border border-stoneBorder text-charcoal font-bold text-xs hover:bg-sand"
+                >−</button>
+                <input
+                  type="number"
+                  id="card-qty-${product.id}"
+                  value="${product.defaultQty}"
+                  min="${product.step}"
+                  step="${product.step}"
+                  class="w-14 text-center bg-transparent text-xs font-bold text-charcoal focus:outline-none"
+                />
+                <button
+                  type="button"
+                  onclick="adjustCardQty(${product.id}, ${product.step})"
+                  class="w-7 h-7 rounded-full bg-white border border-stoneBorder text-charcoal font-bold text-xs hover:bg-sand"
+                >+</button>
+              </div>
+            </div>
+
+            <!-- Add to Bag & Instant WhatsApp Buttons -->
+            <div class="grid grid-cols-5 gap-2">
+              <button
+                type="button"
+                onclick="handleAddProductCard(${product.id})"
+                class="col-span-3 py-3 px-3 rounded-2xl bg-charcoal hover:bg-brass text-alabaster text-xs font-semibold transition-colors"
+              >
+                Add to Bag
+              </button>
+              <button
+                type="button"
+                onclick="instantWhatsAppProduct(${product.id})"
+                title="Order directly on WhatsApp"
+                class="col-span-2 py-3 px-2 rounded-2xl bg-whatsapp hover:bg-whatsappDark text-white text-xs font-semibold transition-colors flex items-center justify-center gap-1"
+              >
+                <span>WhatsApp</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function adjustCardQty(productId, delta) {
+      const input = document.getElementById(`card-qty-${productId}`);
+      if (!input) return;
+      const product = PRODUCTS.find(p => p.id === productId);
+      const minVal = product ? product.step : 1;
+      const nextVal = Math.max(minVal, (parseInt(input.value, 10) || minVal) + delta);
+      input.value = nextVal;
+    }
+
+    function handleAddProductCard(productId) {
+      const input = document.getElementById(`card-qty-${productId}`);
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      const qty = Math.max(1, parseInt(input?.value, 10) || product.defaultQty);
+      addToCart(productId, qty);
+    }
+
+    function instantWhatsAppProduct(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      const input = document.getElementById(`card-qty-${productId}`);
+      const qty = Math.max(1, parseInt(input?.value, 10) || product.defaultQty);
+      const total = qty * product.price;
+      const msg = `Hello Bharti Creatives (Mr. Priyatosh), I want to order:\n• Product: ${product.name}\n• Quantity: ${qty} ${product.unit}\n• Estimated Cost: ${formatINR(total)}\n\nPlease confirm availability & Patna delivery/installation.`;
+      window.open(`https://wa.me/919334121740?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // =========================================================================
+    // 2. SHOPPING BAG / CART LOGIC & WHATSAPP INVOICE CHECKOUT
+    // =========================================================================
+    function addToCart(productId, qty) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const existing = cart.find(item => item.productId === productId);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({ productId, qty });
+      }
+      updateCartUI();
+      showToast(`Added ${qty} ${product.unit} of ${product.name}`);
+    }
+
+    function updateCartItemQty(productId, delta) {
+      const item = cart.find(i => i.productId === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.productId !== productId);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const badge = document.getElementById('cart-badge');
+      const mobileCount = document.getElementById('mobile-nav-cart-count');
+      const dropdownCount = document.getElementById('dropdown-cart-count');
+      const container = document.getElementById('cart-items-container');
+      const subtotalEl = document.getElementById('cart-subtotal');
+      const totalEl = document.getElementById('cart-total');
+
+      const totalItems = cart.length;
+      if (badge) badge.textContent = totalItems;
+      if (mobileCount) mobileCount.textContent = totalItems;
+      if (dropdownCount) dropdownCount.textContent = `${totalItems} item${totalItems === 1 ? '' : 's'}`;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 space-y-3">
+            <div class="w-14 h-14 rounded-full bg-sand mx-auto flex items-center justify-center text-brass text-xl">🛍️</div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal">Your Order Bag is Empty</h3>
+            <p class="text-xs text-charcoal/65 max-w-xs mx-auto">
+              Add 3D wallpapers, wooden/SPC flooring, wall art, or ask our AI Design Concierge to build your estimate.
+            </p>
+            <button type="button" onclick="closeCartDrawer(); openAiDrawer();" class="mt-2 px-5 py-2.5 rounded-full bg-charcoal text-alabaster text-xs font-semibold">
+              Ask AI Concierge
+            </button>
+          </div>
+        `;
+        subtotalEl.textContent = '₹0';
+        totalEl.textContent = '₹0';
+        return;
+      }
+
+      let subtotal = 0;
+      container.innerHTML = cart.map(item => {
+        const product = PRODUCTS.find(p => p.id === item.productId);
+        const lineTotal = product.price * item.qty;
+        subtotal += lineTotal;
+        return `
+          <div class="bg-white rounded-3xl p-4 border border-stoneBorder flex gap-3.5 items-center">
+            <img
+              src="${product.image}"
+              alt="${product.name}"
+              onerror="this.onerror=null;this.src='https://placehold.co/120x120/F2EFE9/18181B?text=Item';"
+              class="w-16 h-16 rounded-2xl object-cover shrink-0 bg-sand"
+            />
+            <div class="flex-1 min-w-0">
+              <h4 class="text-xs sm:text-sm font-bold text-charcoal truncate">${product.name}</h4>
+              <p class="text-[11px] text-charcoal/60">${formatINR(product.price)} / ${product.unit}</p>
+              <div class="flex items-center justify-between mt-2">
+                <div class="inline-flex items-center gap-2 bg-alabaster rounded-full px-2.5 py-1 border border-stoneBorder">
+                  <button type="button" onclick="updateCartItemQty(${product.id}, -${product.step})" class="text-xs font-bold px-1">−</button>
+                  <span class="text-xs font-bold">${item.qty} ${product.unit}</span>
+                  <button type="button" onclick="updateCartItemQty(${product.id}, ${product.step})" class="text-xs font-bold px-1">+</button>
+                </div>
+                <span class="text-xs sm:text-sm font-bold text-charcoal">${formatINR(lineTotal)}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      subtotalEl.textContent = formatINR(subtotal);
+      totalEl.textContent = formatINR(subtotal);
+    }
+
+    function openCartDrawer() {
+      document.getElementById('cart-backdrop').classList.remove('hidden');
+      document.getElementById('cart-drawer').classList.remove('translate-x-full');
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cart-backdrop').classList.add('hidden');
+      document.getElementById('cart-drawer').classList.add('translate-x-full');
+    }
+
+    function checkoutCartOnWhatsApp() {
+      if (cart.length === 0) {
+        showToast('Please add at least one product to your order bag first.');
+        return;
+      }
+
+      const includeSiteVisit = document.getElementById('site-visit-checkbox').checked;
+      let subtotal = 0;
+      let lines = cart.map((item, idx) => {
+        const p = PRODUCTS.find(prod => prod.id === item.productId);
+        const lineTotal = p.price * item.qty;
+        subtotal += lineTotal;
+        return `${idx + 1}. ${p.name} — ${item.qty} ${p.unit} × ${formatINR(p.price)} = ${formatINR(lineTotal)}`;
+      });
+
+      let msg = `Hello Bharti Creatives (Mr. Priyatosh),\nI would like to place the following order:\n\n`;
+      if (currentUser) {
+        msg += `Client: ${currentUser.name} (${currentUser.contact}) [VIP Account]\n\n`;
+      }
+      msg += lines.join('\n');
+      msg += `\n\n• Estimated Total: ${formatINR(subtotal)}`;
+      msg += `\n• Patna On-Site Measurement: ${includeSiteVisit ? 'Yes, please schedule' : 'Not required right now'}`;
+      msg += `\n\nPlease confirm availability & next steps.`;
+
+      window.open(`https://wa.me/919334121740?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // =========================================================================
+    // 3. INTERACTIVE ROOM COST & SQ.FT ESTIMATOR
+    // =========================================================================
+    function recalculateEstimator() {
+      const length = Math.max(1, parseFloat(document.getElementById('est-length').value) || 10);
+      const width = Math.max(1, parseFloat(document.getElementById('est-width').value) || 10);
+      const productId = parseInt(document.getElementById('est-material').value, 10);
+      const product = PRODUCTS.find(p => p.id === productId) || PRODUCTS[1];
+
+      const sqft = Math.round(length * width);
+      const total = sqft * product.price;
+
+      document.getElementById('est-summary-title').textContent = `${selectedEstRoom} Project`;
+      document.getElementById('est-total-sqft').textContent = sqft;
+      document.getElementById('est-mat-name').textContent = product.name;
+      document.getElementById('est-unit-rate').textContent = `${formatINR(product.price)} / ${product.unit}`;
+      document.getElementById('est-total-cost').textContent = formatINR(total);
+    }
+
+    // =========================================================================
+    // 4. INTERACTIVE SIGN-IN & VIP CLIENT ACCOUNT SYSTEM
+    // =========================================================================
+    function openSignInModal() {
+      document.getElementById('signin-modal').classList.remove('hidden');
+    }
+
+    function closeSignInModal() {
+      document.getElementById('signin-modal').classList.add('hidden');
+    }
+
+    function closeAccountDropdown() {
+      document.getElementById('account-dropdown').classList.add('hidden');
+    }
+
+    function setSignedInUser(name, contact) {
+      currentUser = { name, contact };
+      const shortName = name.split(' ')[0];
+      document.getElementById('auth-btn-label').textContent = `${shortName} • VIP`;
+      document.getElementById('dropdown-user-name').textContent = name;
+      document.getElementById('dropdown-user-contact').textContent = contact;
+      closeSignInModal();
+      showToast(`Welcome back, ${name}! VIP Studio Member active.`);
+    }
+
+    function signOutUser() {
+      currentUser = null;
+      document.getElementById('auth-btn-label').textContent = 'Sign In';
+      closeAccountDropdown();
+      showToast('Signed out of your client account.');
+    }
+
+    // =========================================================================
+    // 5. AI DESIGN & ORDER ASSISTANT CONCIERGE
+    // =========================================================================
+    function openAiDrawer() {
+      document.getElementById('ai-chat-window').classList.remove('hidden');
+    }
+
+    function closeAiDrawer() {
+      document.getElementById('ai-chat-window').classList.add('hidden');
+    }
+
+    function toggleAiDrawer() {
+      const win = document.getElementById('ai-chat-window');
+      win.classList.toggle('hidden');
+    }
+
+    function appendAiBubble(htmlContent, isUser = false) {
+      const feed = document.getElementById('ai-messages');
+      const wrapper = document.createElement('div');
+      wrapper.className = isUser ? 'flex justify-end' : 'flex justify-start';
+
+      const bubble = document.createElement('div');
+      bubble.className = isUser
+        ? 'bg-charcoal text-alabaster rounded-3xl rounded-br-md px-4 py-3 max-w-[85%] text-xs sm:text-sm leading-relaxed shadow-sm'
+        : 'bg-white text-charcoal border border-stoneBorder rounded-3xl rounded-bl-md px-4 py-3 max-w-[90%] text-xs sm:text-sm leading-relaxed shadow-sm space-y-2.5';
+      bubble.innerHTML = htmlContent;
+
+      wrapper.appendChild(bubble);
+      feed.appendChild(wrapper);
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    function generateAiResponse(userText) {
+      const q = userText.toLowerCase();
+
+      // Check for room dimensions like "12x15" or "12 x 15"
+      const dimMatch = q.match(/(\d+)\s*[x×*]\s*(\d+)/);
+      if (dimMatch) {
+        const l = parseInt(dimMatch[1], 10);
+        const w = parseInt(dimMatch[2], 10);
+        const area = l * w;
+        const isWallpaper = q.includes('wall') || q.includes('paper');
+        const product = isWallpaper ? PRODUCTS[1] : PRODUCTS[2]; // 3D Wallpaper (120) or LVT/SPC Flooring (95)
+        const cost = area * product.price;
+
+        return `
+          <p>For a <strong>${l}×${w} ft (${area} sq.ft)</strong> room, I recommend our <strong>${product.name}</strong> at <strong>${formatINR(product.price)}/${product.unit}</strong>.</p>
+          <div class="p-2.5 rounded-2xl bg-sand text-xs">
+            <strong>Estimated Total:</strong> ${formatINR(cost)} (Includes Patna laser measurement)
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button type="button" onclick="addToCart(${product.id}, ${area}); openCartDrawer();" class="px-3 py-1.5 rounded-full bg-charcoal text-white text-[11px] font-semibold">
+              + Add ${area} sq.ft to Bag
+            </button>
+            <button type="button" onclick="checkoutCartOnWhatsApp()" class="px-3 py-1.5 rounded-full bg-whatsapp text-white text-[11px] font-semibold">
+              Order on WhatsApp
+            </button>
+          </div>
+        `;
+      }
+
+      if (q.includes('wallpaper') || q.includes('living room')) {
+        return `
+          <p>For living rooms, our two bestsellers at Kankarbagh Studio are:</p>
+          <ul class="list-disc pl-4 space-y-1 text-xs">
+            <li><strong>3D Customized Mural Wallpaper</strong> — ₹120/sq.ft (Moisture-proof, matte finish)</li>
+            <li><strong>Royal European Non-Woven Roll</strong> — ₹3,500/Roll (50 sq.ft coverage)</li>
+          </ul>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button type="button" onclick="addToCart(2, 100)" class="px-3 py-1.5 rounded-full bg-charcoal text-white text-[11px] font-semibold">
+              + Add 100 sq.ft 3D Mural
+            </button>
+            <button type="button" onclick="addToCart(1, 2)" class="px-3 py-1.5 rounded-full bg-brass text-white text-[11px] font-semibold">
+              + Add 2 European Rolls
+            </button>
+          </div>
+        `;
+      }
+
+      if (q.includes('floor') || q.includes('wood') || q.includes('vinyl') || q.includes('turf')) {
+        return `
+          <p>We supply & install four premium flooring surfaces across Bihar & Jharkhand:</p>
+          <ul class="list-disc pl-4 space-y-1 text-xs">
+            <li><strong>LVT / SPC Luxury Vinyl Plank</strong> — ₹95/sq.ft</li>
+            <li><strong>Engineered Wooden Plank</strong> — ₹125/sq.ft</li>
+            <li><strong>Artificial Balcony Turf</strong> — ₹125/sq.ft</li>
+          </ul>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button type="button" onclick="addToCart(3, 150)" class="px-3 py-1.5 rounded-full bg-charcoal text-white text-[11px] font-semibold">
+              + Add 150 sq.ft SPC Vinyl
+            </button>
+            <button type="button" onclick="addToCart(5, 150)" class="px-3 py-1.5 rounded-full bg-brass text-white text-[11px] font-semibold">
+              + Add 150 sq.ft Wooden
+            </button>
+          </div>
+        `;
+      }
+
+      if (q.includes('visit') || q.includes('kankarbagh') || q.includes('address') || q.includes('location')) {
+        return `
+          <p>Visit <strong>Mr. Priyatosh</strong> at our Patna studios (Mon–Sat, Opens 11:00 AM):</p>
+          <p class="text-xs bg-sand p-2.5 rounded-2xl">
+            <strong>Showroom:</strong> Shop 4 & 5, Gokul Plaza, Kankarbagh Main Road<br/>
+            <strong>Head Office:</strong> C/9, Housing Colony (Back of V-Mart), Kankarbagh, Patna - 800020
+          </p>
+          <a href="https://wa.me/919334121740?text=Hello%20Mr.%20Priyatosh%2C%20I%20would%20like%20to%20book%20a%20Kankarbagh%20studio%20%2F%20site%20visit." target="_blank" rel="noopener noreferrer" class="inline-block px-3.5 py-1.5 rounded-full bg-whatsapp text-white text-[11px] font-semibold">
+            Book Visit on WhatsApp →
+          </a>
+        `;
+      }
+
+      if (q.includes('whatsapp') || q.includes('checkout') || q.includes('order')) {
+        if (cart.length > 0) {
+          return `
+            <p>You currently have <strong>${cart.length} item(s)</strong> in your order bag! Click below to send your itemized invoice directly to <strong>+91 93341 21740</strong>:</p>
+            <button type="button" onclick="checkoutCartOnWhatsApp()" class="px-4 py-2 rounded-full bg-whatsapp text-white text-xs font-semibold">
+              💬 Send Order to WhatsApp Now
+            </button>
+          `;
+        }
+        return `
+          <p>Your bag is currently empty—would you like me to add our popular <strong>3D Customized Mural Wallpaper (100 sq.ft)</strong> or connect you directly to Mr. Priyatosh on WhatsApp?</p>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button type="button" onclick="addToCart(2, 100); openCartDrawer();" class="px-3 py-1.5 rounded-full bg-charcoal text-white text-[11px] font-semibold">
+              + Add 3D Wallpaper
+            </button>
+            <a href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full bg-whatsapp text-white text-[11px] font-semibold">
+              Direct WhatsApp
+            </a>
+          </div>
+        `;
+      }
+
+      return `
+        <p>I can help you choose <strong>3D wallpapers</strong>, <strong>wooden/SPC flooring</strong>, <strong>3D wall art</strong>, or <strong>turnkey interior packages (₹1,500/sq.ft)</strong>, calculate room dimensions (e.g., <em>"12x15 ft"</em>), and send your order straight to WhatsApp!</p>
+        <div class="flex flex-wrap gap-1.5 pt-1">
+          <button type="button" onclick="addToCart(2, 100)" class="px-3 py-1.5 rounded-full bg-charcoal text-white text-[11px] font-semibold">
+            + Add 3D Wallpaper
+          </button>
+          <button type="button" onclick="openCartDrawer()" class="px-3 py-1.5 rounded-full bg-sand text-charcoal text-[11px] font-semibold border border-stoneBorder">
+            View Order Bag
+          </button>
+        </div>
+      `;
+    }
+
+    function sendQuickPrompt(text) {
+      appendAiBubble(text, true);
+      setTimeout(() => {
+        appendAiBubble(generateAiResponse(text), false);
+      }, 280);
+    }
+
+    // =========================================================================
+    // INITIALIZATION & EVENT LISTENERS
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+      // Render Catalog & Cart
+      renderProducts();
+      updateCartUI();
+      recalculateEstimator();
+
+      // Seed AI Concierge Welcome Message
+      appendAiBubble(`
+        <p>Namaste! Welcome to <strong>Bharti Creatives</strong> (Kankarbagh, Patna). I'm your AI Design & Order Assistant.</p>
+        <p class="text-xs text-charcoal/70">Ask me for room recommendations, type dimensions like <strong>"12x15 ft"</strong>, or tap a quick action below to build your order!</p>
+      `, false);
+
+      // Navbar scroll effect
+      const navPill = document.getElementById('glass-navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) navPill.classList.add('scrolled');
+        else navPill.classList.remove('scrolled');
+      });
+
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('menu-open-icon');
+      const closeIcon = document.getElementById('menu-close-icon');
+
+      window.closeMobileMenu = function () {
+        mobileMenu.classList.add('hidden');
+        openIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      };
+
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          openIcon.classList.add('hidden');
+          closeIcon.classList.remove('hidden');
+        } else {
+          window.closeMobileMenu();
+        }
+      });
+
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', window.closeMobileMenu);
+      });
+
+      // Catalog category filters
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.getAttribute('data-cat');
+          document.querySelectorAll('.cat-btn').forEach(b => {
+            b.classList.remove('bg-charcoal', 'text-alabaster');
+            b.classList.add('bg-white', 'border', 'border-stoneBorder', 'text-charcoal');
+          });
+          btn.classList.remove('bg-white', 'border', 'border-stoneBorder', 'text-charcoal');
+          btn.classList.add('bg-charcoal', 'text-alabaster');
+          renderProducts();
+        });
+      });
+
+      // Cart drawer listeners
+      document.getElementById('open-cart-btn').addEventListener('click', openCartDrawer);
+      document.getElementById('checkout-whatsapp-btn').addEventListener('click', checkoutCartOnWhatsApp);
+
+      // Estimator listeners
+      document.querySelectorAll('.est-room-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedEstRoom = btn.getAttribute('data-room');
+          document.querySelectorAll('.est-room-btn').forEach(b => {
+            b.classList.remove('bg-brass', 'text-white');
+            b.classList.add('bg-white/10', 'text-white/80');
+          });
+          btn.classList.remove('bg-white/10', 'text-white/80');
+          btn.classList.add('bg-brass', 'text-white');
+          recalculateEstimator();
+        });
+      });
+
+      document.getElementById('est-length').addEventListener('input', recalculateEstimator);
+      document.getElementById('est-width').addEventListener('input', recalculateEstimator);
+      document.getElementById('est-material').addEventListener('change', recalculateEstimator);
+
+      document.getElementById('est-add-cart-btn').addEventListener('click', () => {
+        const length = Math.max(1, parseFloat(document.getElementById('est-length').value) || 10);
+        const width = Math.max(1, parseFloat(document.getElementById('est-width').value) || 10);
+        const sqft = Math.round(length * width);
+        const productId = parseInt(document.getElementById('est-material').value, 10);
+        addToCart(productId, sqft);
+        openCartDrawer();
+      });
+
+      document.getElementById('est-wa-btn').addEventListener('click', () => {
+        const length = Math.max(1, parseFloat(document.getElementById('est-length').value) || 10);
+        const width = Math.max(1, parseFloat(document.getElementById('est-width').value) || 10);
+        const sqft = Math.round(length * width);
+        const productId = parseInt(document.getElementById('est-material').value, 10);
+        const product = PRODUCTS.find(p => p.id === productId);
+        const total = sqft * product.price;
+        const msg = `Hello Bharti Creatives (Mr. Priyatosh), I used your Room Estimator:\n• Space: ${selectedEstRoom} (${length}×${width} ft = ${sqft} sq.ft)\n• Material: ${product.name}\n• Estimated Cost: ${formatINR(total)}\n\nPlease share availability & Patna site visit details.`;
+        window.open(`https://wa.me/919334121740?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+      });
+
+      // Sign-in / VIP Account listeners
+      document.getElementById('open-signin-btn').addEventListener('click', () => {
+        if (currentUser) {
+          document.getElementById('account-dropdown').classList.toggle('hidden');
+        } else {
+          openSignInModal();
+        }
+      });
+
+      document.getElementById('demo-login-btn').addEventListener('click', () => {
+        setSignedInUser('Aarav Sharma', 'Kankarbagh, Patna • VIP Client');
+      });
+
+      document.getElementById('custom-signin-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('signin-name').value.trim();
+        const contact = document.getElementById('signin-contact').value.trim();
+        if (name && contact) {
+          setSignedInUser(name, contact);
+        }
+      });
+
+      document.getElementById('signout-btn').addEventListener('click', signOutUser);
+
+      // AI Chat Form submission
+      document.getElementById('ai-chat-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = document.getElementById('ai-user-input');
+        const text = input.value.trim();
+        if (!text) return;
+        input.value = '';
+        appendAiBubble(text, true);
+        setTimeout(() => {
+          appendAiBubble(generateAiResponse(text), false);
+        }, 300);
+      });
+    });
+  </script>
 </body>
 </html>
