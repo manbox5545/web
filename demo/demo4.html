@@ -1,9 +1,1106 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#0b1020">
-<title>Demo 4 — Studio Showcase</title>
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 75% 0%,rgba(100,84,230,.22),transparent 35%),#080d1a;color:#f4f7ff;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;place-items:center;padding:22px}main{width:min(720px,100%);padding:clamp(24px,6vw,56px);border:1px solid #ffffff1c;border-radius:28px;background:linear-gradient(145deg,#ffffff0b,#ffffff04);box-shadow:0 30px 100px #0003}a{color:inherit;text-decoration:none}.back{display:inline-flex;gap:8px;align-items:center;color:#c8c2ff;font-size:.92rem;font-weight:700}.tag{margin-top:54px;color:#9c93ff;font-size:.78rem;font-weight:800;letter-spacing:.14em}h1{font-size:clamp(2.5rem,8vw,4.8rem);line-height:1;letter-spacing:-.07em;margin:15px 0}p{color:#a5b0c8;line-height:1.75;font-size:1.05rem;max-width:520px}.pill{display:inline-block;margin-top:20px;padding:12px 16px;border:1px solid #ffffff24;border-radius:13px;background:#ffffff09;font-weight:700}@media(max-width:480px){main{border-radius:20px}.tag{margin-top:38px}}
-</style></head>
-<body><main><a class="back" href="index.html">← Back to all demos</a><div class="tag">STUDIO / SHOWCASE · DEMO 04</div><h1>Demo Four</h1><p>This is a placeholder page for demo4.html. Replace this content with your actual demo while keeping the link back to the showcase.</p><a class="pill" href="index.html">Return to showcase ↗</a></main></body></html>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharti Creatives | Luxury Interior Design & Turnkey Execution in Patna</title>
+  <meta name="description" content="Bharti Creatives, led by Mr. Priyatosh in Kankarbagh, Patna, offers luxury residential & commercial interior design, 3D wallpapers, modular kitchens, false ceilings, and wooden flooring across Bihar & Jharkhand." />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Luxury) & Plus Jakarta Sans (Crisp Modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF9F6',
+            sand: '#F3EFEA',
+            stoneBorder: '#E6E0D6',
+            charcoal: '#1A1A1A',
+            charcoalSoft: '#2B2A29',
+            brass: '#B5925F',
+            brassDark: '#9A7848',
+            whatsapp: '#25D366',
+            whatsappDark: '#1EBE5D',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          borderRadius: {
+            '2xl': '1rem',
+            '3xl': '1.5rem',
+            '4xl': '2rem',
+          },
+          boxShadow: {
+            'soft': '0 20px 50px -15px rgba(26, 26, 26, 0.06)',
+            'card': '0 10px 30px -10px rgba(26, 26, 26, 0.05)',
+            'glow': '0 12px 32px -6px rgba(37, 211, 102, 0.42)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Glassmorphism & Refined Interactions */
+    body {
+      background-color: #FAF9F6;
+      color: #1A1A1A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .glass-navbar {
+      background: rgba(250, 249, 246, 0.74);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(230, 224, 214, 0.75);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .glass-navbar.scrolled {
+      background: rgba(250, 249, 246, 0.88);
+      box-shadow: 0 10px 30px -10px rgba(26, 26, 26, 0.07);
+    }
+
+    .glass-drawer {
+      background: rgba(250, 249, 246, 0.94);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+    }
+
+    .glass-badge {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+    }
+
+    .hero-gradient-fallback {
+      background: linear-gradient(135deg, #2C2621 0%, #4A3E35 50%, #8E7353 100%);
+    }
+
+    .service-card {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 48px -16px rgba(26, 26, 26, 0.09);
+      border-color: #B5925F;
+    }
+
+    .portfolio-img {
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .portfolio-card:hover .portfolio-img {
+      transform: scale(1.06);
+    }
+
+    @keyframes pulseRing {
+      0% {
+        transform: scale(0.95);
+        opacity: 0.75;
+      }
+      70% {
+        transform: scale(1.38);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1.38);
+        opacity: 0;
+      }
+    }
+
+    .wa-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #25D366;
+      z-index: -1;
+      animation: pulseRing 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brass/20 selection:text-charcoal">
+
+  <!-- ===================================================================== -->
+  <!-- TRANSPARENT BLURRY GLASSMORPHISM NAVBAR                               -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="glass-navbar fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Identity -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-charcoal text-alabaster flex items-center justify-center shadow-sm group-hover:bg-brass transition-colors duration-300">
+            <!-- Architectural Monogram Icon -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18" />
+              <path d="M5 21V7l7-4 7 4v14" />
+              <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6" />
+              <path d="M9 9h.01" />
+              <path d="M15 9h.01" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif text-2xl font-bold tracking-tight text-charcoal block leading-none">
+              BHARTI CREATIVES
+            </span>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-brass font-semibold mt-1 block">
+              Interior Architecture • Patna
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-charcoal/80">
+          <a href="#about" class="hover:text-brass transition-colors py-2">Studio & Legacy</a>
+          <a href="#services" class="hover:text-brass transition-colors py-2">Services</a>
+          <a href="#portfolio" class="hover:text-brass transition-colors py-2">Showcase</a>
+          <a href="#reviews" class="hover:text-brass transition-colors py-2">Client Ratings</a>
+          <a href="#quote" class="hover:text-brass transition-colors py-2">Estimate</a>
+          <a href="#contact" class="hover:text-brass transition-colors py-2">Studios</a>
+        </nav>
+
+        <!-- Desktop WhatsApp Action -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a
+            href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20book%20an%20interior%20design%20consultation."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 bg-charcoal hover:bg-brass text-alabaster text-sm font-semibold px-5 py-3 rounded-2xl transition-all duration-300 shadow-sm hover:shadow-md"
+          >
+            <!-- WhatsApp SVG -->
+            <svg class="w-4 h-4 text-whatsapp fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+            </svg>
+            <span>+91 93341 21740</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle Menu"
+          class="lg:hidden p-3 rounded-2xl text-charcoal hover:bg-sand transition-colors focus:outline-none"
+        >
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Glass Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden glass-drawer border-t border-stoneBorder px-4 pt-4 pb-6 space-y-2 shadow-soft">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-2xl text-base font-medium text-charcoal hover:bg-sand">Studio & Legacy</a>
+      <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-2xl text-base font-medium text-charcoal hover:bg-sand">Interior Services</a>
+      <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-2xl text-base font-medium text-charcoal hover:bg-sand">Design Showcase</a>
+      <a href="#reviews" class="mobile-nav-link block px-4 py-3 rounded-2xl text-base font-medium text-charcoal hover:bg-sand">Ratings & Reviews</a>
+      <a href="#quote" class="mobile-nav-link block px-4 py-3 rounded-2xl text-base font-medium text-charcoal hover:bg-sand">Quick Estimate</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-2xl text-base font-medium text-charcoal hover:bg-sand">Kankarbagh Studios</a>
+      <div class="pt-3">
+        <a
+          href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20interior%20design%20services."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center gap-2.5 w-full bg-whatsapp hover:bg-whatsappDark text-white font-semibold py-3.5 px-5 rounded-2xl shadow-md transition-all"
+        >
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+          </svg>
+          <span>Chat on WhatsApp (+91 93341 21740)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- EDITORIAL HERO SECTION                                                -->
+  <!-- ===================================================================== -->
+  <section id="home" class="pt-28 pb-16 sm:pt-32 sm:pb-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Content Column -->
+        <div class="lg:col-span-6 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sand border border-stoneBorder text-xs font-semibold uppercase tracking-widest text-charcoal/80">
+            <span class="w-2 h-2 rounded-full bg-brass"></span>
+            <span>Kankarbagh, Patna • Serving Bihar & Jharkhand</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal leading-[1.08] tracking-tight">
+            Crafting Timeless <span class="italic text-brass">Residential</span> & <span class="italic text-brass">Commercial</span> Spaces.
+          </h1>
+
+          <p class="text-base sm:text-lg text-charcoal/75 leading-relaxed max-w-xl">
+            Led by proprietor <strong class="text-charcoal font-semibold">Mr. Priyatosh</strong>, <strong class="text-charcoal font-semibold">Bharti Creatives</strong> brings a decade of architectural precision, bespoke 3D visualization, modular craftsmanship, and turnkey interior execution across Patna, Bihar, and Jharkhand.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a
+              href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20interior%20design%20services."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-3 bg-whatsapp hover:bg-whatsappDark text-white font-semibold px-7 py-4 rounded-2xl shadow-glow transition-all duration-300 transform hover:-translate-y-0.5 text-base"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+              </svg>
+              <span>Consult on WhatsApp</span>
+            </a>
+
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-sand text-charcoal font-semibold px-7 py-4 rounded-2xl border border-stoneBorder transition-all duration-300 text-base"
+            >
+              <span>Explore Services</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Verified Trust Metrics Bar -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-4 border-t border-stoneBorder">
+            <div class="bg-white/70 rounded-2xl p-3.5 sm:p-4 border border-stoneBorder/70">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-charcoal">10+ Yrs</div>
+              <div class="text-xs text-charcoal/65 font-medium mt-0.5">Design Legacy</div>
+            </div>
+            <div class="bg-white/70 rounded-2xl p-3.5 sm:p-4 border border-stoneBorder/70">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-charcoal flex items-center gap-1">
+                <span>4.7</span><span class="text-brass text-xl">★</span>
+              </div>
+              <div class="text-xs text-charcoal/65 font-medium mt-0.5">Justdial Rated</div>
+            </div>
+            <div class="bg-white/70 rounded-2xl p-3.5 sm:p-4 border border-stoneBorder/70">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-charcoal flex items-center gap-1">
+                <span>4.5</span><span class="text-brass text-xl">★</span>
+              </div>
+              <div class="text-xs text-charcoal/65 font-medium mt-0.5">IndiaMART Verified</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Editorial Visual Column -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative rounded-4xl overflow-hidden shadow-soft border border-stoneBorder hero-gradient-fallback aspect-[4/4.3]">
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+              alt="Luxury living room interior design by Bharti Creatives Patna"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x960/2C2621/FAF9F6?text=Bharti+Creatives+Patna';"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/45 via-transparent to-transparent"></div>
+
+            <!-- Floating Glass Badge Bottom Left -->
+            <div class="glass-badge absolute bottom-5 left-5 right-5 sm:right-auto sm:max-w-sm rounded-3xl p-4 sm:p-5 shadow-lg">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-2xl bg-brass text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider font-bold text-brass">Turnkey Execution</p>
+                  <p class="text-sm font-semibold text-charcoal mt-0.5">3D Visualization to Final Handover</p>
+                  <p class="text-xs text-charcoal/70 mt-1">Residential Flats, Offices, Restaurants, Hotels & Showrooms</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- ABOUT BHARTI CREATIVES & LEADERSHIP                                   -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-sand/65 border-y border-stoneBorder">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Image Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-4xl overflow-hidden shadow-card border border-stoneBorder bg-charcoal aspect-[4/4.5]">
+            <img
+              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=85"
+              alt="Modern architectural interior craftsmanship in Patna"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x900/3A332C/FAF9F6?text=Architectural+Craftsmanship';"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+
+        <!-- Right Story & Details -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass block">
+            About Bharti Creatives
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal leading-tight">
+            A Decade of Transforming Spaces Across Bihar & Jharkhand.
+          </h2>
+          <p class="text-charcoal/75 text-base sm:text-lg leading-relaxed">
+            Headquartered in <strong class="text-charcoal font-semibold">Kankarbagh, Patna</strong>, <strong class="text-charcoal font-semibold">Bharti Creatives</strong> is an established interior design and architectural decoration firm guided by proprietor <strong class="text-charcoal font-semibold">Mr. Priyatosh</strong>. Over the past ten years, we have built a reputation for blending functional ergonomics with refined visual aesthetics.
+          </p>
+          <p class="text-charcoal/75 text-base leading-relaxed">
+            Whether designing a warm contemporary apartment in Patna or executing a high-footfall commercial showroom, restaurant, hospital, or corporate office in Bihar and Jharkhand, our team provides end-to-end technical guidance, accurate 3D modeling, premium material sourcing, and disciplined on-time handover.
+          </p>
+
+          <!-- Key Differentiators Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+            <div class="bg-alabaster rounded-3xl p-5 border border-stoneBorder">
+              <h3 class="font-semibold text-charcoal text-base flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brass"></span>
+                Led by Mr. Priyatosh
+              </h3>
+              <p class="text-sm text-charcoal/70 mt-1.5 leading-relaxed">
+                Hands-on technical supervision, transparent budgeting, and personalized design consultation at every milestone.
+              </p>
+            </div>
+            <div class="bg-alabaster rounded-3xl p-5 border border-stoneBorder">
+              <h3 class="font-semibold text-charcoal text-base flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brass"></span>
+                Regional Turnkey Reach
+              </h3>
+              <p class="text-sm text-charcoal/70 mt-1.5 leading-relaxed">
+                Two physical studios on Kankarbagh Main Road & Housing Colony serving projects across Bihar & Jharkhand.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- COMPREHENSIVE SERVICES GRID                                           -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl mx-auto text-center space-y-4 mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Our Expertise</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal">
+          Bespoke Interior & Architectural Solutions
+        </h2>
+        <p class="text-charcoal/70 text-base sm:text-lg">
+          From initial 3D spatial planning to custom wall finishes, flooring, and turnkey execution—tailored for homes and commercial enterprises.
+        </p>
+      </div>
+
+      <!-- 6 Soft-Rounded Service Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <!-- Service 1: Residential Interiors -->
+        <div class="service-card bg-white rounded-4xl p-7 border border-stoneBorder shadow-card flex flex-col justify-between">
+          <div>
+            <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-sand text-brass flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">
+              Turnkey Residential Interiors
+            </h3>
+            <p class="text-sm text-charcoal/70 leading-relaxed mb-5">
+              Complete interior design and execution for luxury apartments, flats, and independent homes—featuring custom furniture, wardrobes, lighting, and cohesive color palettes.
+            </p>
+            <ul class="space-y-2 text-xs text-charcoal/80 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> 2BHK, 3BHK, 4BHK Flats & Duplexes</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Custom Sofas, Beds & TV Units</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Complete Space Optimization</li>
+            </ul>
+          </div>
+          <a
+            href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20Turnkey%20Residential%20Interiors."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-between w-full px-4 py-3 rounded-2xl bg-sand hover:bg-charcoal text-charcoal hover:text-alabaster text-xs font-semibold transition-colors"
+          >
+            <span>Enquire on WhatsApp</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Service 2: Commercial & Hospitality -->
+        <div class="service-card bg-white rounded-4xl p-7 border border-stoneBorder shadow-card flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sand text-brass flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">
+              Commercial & Hospitality Spaces
+            </h3>
+            <p class="text-sm text-charcoal/70 leading-relaxed mb-5">
+              Brand-elevating interiors engineered for customer experience and workflow efficiency across corporate offices, retail showrooms, restaurants, salons, hotels, and hospitals.
+            </p>
+            <ul class="space-y-2 text-xs text-charcoal/80 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Corporate Offices & Retail Showrooms</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Restaurants, Cafes, Salons & Hotels</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Hospitals & Healthcare Clinics</li>
+            </ul>
+          </div>
+          <a
+            href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20Commercial%20%26%20Hospitality%20Interior%20Design."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-between w-full px-4 py-3 rounded-2xl bg-sand hover:bg-charcoal text-charcoal hover:text-alabaster text-xs font-semibold transition-colors"
+          >
+            <span>Enquire on WhatsApp</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Service 3: Modular Kitchens & False Ceilings -->
+        <div class="service-card bg-white rounded-4xl p-7 border border-stoneBorder shadow-card flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sand text-brass flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">
+              Modular Kitchens & POP Ceilings
+            </h3>
+            <p class="text-sm text-charcoal/70 leading-relaxed mb-5">
+              Sleek, ergonomic modular kitchens built with moisture-resistant hardware paired with architectural POP and gypsum false ceilings featuring warm ambient cove lighting.
+            </p>
+            <ul class="space-y-2 text-xs text-charcoal/80 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> L-Shaped, U-Shaped & Island Kitchens</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Designer POP & Gypsum False Ceilings</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Concealed LED & Profile Lighting</li>
+            </ul>
+          </div>
+          <a
+            href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20Modular%20Kitchens%20%26%20False%20Ceilings."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-between w-full px-4 py-3 rounded-2xl bg-sand hover:bg-charcoal text-charcoal hover:text-alabaster text-xs font-semibold transition-colors"
+          >
+            <span>Enquire on WhatsApp</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Service 4: 3D Wallpapers & Wall Art -->
+        <div class="service-card bg-white rounded-4xl p-7 border border-stoneBorder shadow-card flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sand text-brass flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">
+              3D Wallpapers & Wall Painting
+            </h3>
+            <p class="text-sm text-charcoal/70 leading-relaxed mb-5">
+              Create dramatic focal walls with high-definition customized 3D wallpapers, printed designer murals, textured wall finishes, and hand-crafted 3D wall painting.
+            </p>
+            <ul class="space-y-2 text-xs text-charcoal/80 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Customized 3D & Printed Wallpapers</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Bespoke 3D Wall Painting & Murals</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Washable & Fade-Resistant Finishes</li>
+            </ul>
+          </div>
+          <a
+            href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%203D%20Wallpapers%20%26%20Wall%20Painting."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-between w-full px-4 py-3 rounded-2xl bg-sand hover:bg-charcoal text-charcoal hover:text-alabaster text-xs font-semibold transition-colors"
+          >
+            <span>Enquire on WhatsApp</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Service 5: Wooden, Vinyl, PVC & Turf Flooring -->
+        <div class="service-card bg-white rounded-4xl p-7 border border-stoneBorder shadow-card flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sand text-brass flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">
+              Premium Flooring & Turf
+            </h3>
+            <p class="text-sm text-charcoal/70 leading-relaxed mb-5">
+              Durable, seamless flooring installations tailored to residential warmth and high-traffic commercial durability—including wooden planks, vinyl, PVC, and balcony turf.
+            </p>
+            <ul class="space-y-2 text-xs text-charcoal/80 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Laminated & Engineered Wooden Flooring</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Commercial Vinyl & PVC Flooring</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Artificial Grass & Terrace Turf</li>
+            </ul>
+          </div>
+          <a
+            href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20Wooden%2C%20Vinyl%2C%20PVC%20%26%20Turf%20Flooring."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-between w-full px-4 py-3 rounded-2xl bg-sand hover:bg-charcoal text-charcoal hover:text-alabaster text-xs font-semibold transition-colors"
+          >
+            <span>Enquire on WhatsApp</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Service 6: 3D Modeling & Space Planning -->
+        <div class="service-card bg-white rounded-4xl p-7 border border-stoneBorder shadow-card flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sand text-brass flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">
+              3D Modeling & Space Planning
+            </h3>
+            <p class="text-sm text-charcoal/70 leading-relaxed mb-5">
+              Visualize every corner of your property before civil work begins with photorealistic 3D architectural renders, CAD floor layouts, and technical material guidance.
+            </p>
+            <ul class="space-y-2 text-xs text-charcoal/80 font-medium mb-6">
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Photorealistic 3D Interior Renders</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> Architectural Floor & Electrical Plans</li>
+              <li class="flex items-center gap-2"><span class="text-brass">✓</span> End-to-End Technical Consultation</li>
+            </ul>
+          </div>
+          <a
+            href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%203D%20Modeling%20%26%20Space%20Planning."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-between w-full px-4 py-3 rounded-2xl bg-sand hover:bg-charcoal text-charcoal hover:text-alabaster text-xs font-semibold transition-colors"
+          >
+            <span>Enquire on WhatsApp</span>
+            <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PORTFOLIO / SIGNATURE DESIGN SHOWCASE                                 -->
+  <!-- ===================================================================== -->
+  <section id="portfolio" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-charcoal text-alabaster rounded-t-[2.5rem] sm:rounded-t-[3.5rem]">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Header & Interactive Filter Buttons -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="space-y-3">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Design Showcase</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-white">
+            Curated Aesthetic Concepts
+          </h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2" id="portfolio-filters">
+          <button data-filter="all" class="filter-btn active px-4 py-2.5 rounded-2xl text-xs font-semibold bg-brass text-white transition-all">
+            All Projects
+          </button>
+          <button data-filter="residential" class="filter-btn px-4 py-2.5 rounded-2xl text-xs font-semibold bg-white/10 text-white/80 hover:bg-white/20 transition-all">
+            Residential & Kitchens
+          </button>
+          <button data-filter="commercial" class="filter-btn px-4 py-2.5 rounded-2xl text-xs font-semibold bg-white/10 text-white/80 hover:bg-white/20 transition-all">
+            Offices & Hospitality
+          </button>
+          <button data-filter="walls" class="filter-btn px-4 py-2.5 rounded-2xl text-xs font-semibold bg-white/10 text-white/80 hover:bg-white/20 transition-all">
+            3D Walls & Flooring
+          </button>
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="portfolio-grid">
+        
+        <!-- Item 1 -->
+        <div class="portfolio-card group relative rounded-4xl overflow-hidden bg-charcoalSoft border border-white/10 aspect-[4/3.4]" data-category="residential">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+            alt="Contemporary Luxury Apartment Living Space"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x680/2B2A29/FAF9F6?text=Luxury+Apartment+Interior';"
+            class="portfolio-img w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/25 to-transparent p-6 flex flex-col justify-end">
+            <span class="text-[11px] uppercase tracking-widest text-brass font-bold">Residential Turnkey</span>
+            <h3 class="font-serif text-2xl font-semibold text-white mt-1">Modern Luxury Apartment</h3>
+            <p class="text-xs text-white/75 mt-1">POP False Ceiling, Custom Furniture & Warm Cove Lighting</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="portfolio-card group relative rounded-4xl overflow-hidden bg-charcoalSoft border border-white/10 aspect-[4/3.4]" data-category="commercial">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=85"
+            alt="Executive Corporate Office Interior"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x680/2B2A29/FAF9F6?text=Executive+Office+Design';"
+            class="portfolio-img w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/25 to-transparent p-6 flex flex-col justify-end">
+            <span class="text-[11px] uppercase tracking-widest text-brass font-bold">Commercial Space</span>
+            <h3 class="font-serif text-2xl font-semibold text-white mt-1">Executive Corporate Studio</h3>
+            <p class="text-xs text-white/75 mt-1">Acoustic Partitioning, Vinyl Flooring & Ergonomic Workstations</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="portfolio-card group relative rounded-4xl overflow-hidden bg-charcoalSoft border border-white/10 aspect-[4/3.4]" data-category="residential">
+          <img
+            src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85"
+            alt="Bespoke Modular Kitchen Design"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x680/2B2A29/FAF9F6?text=Modular+Kitchen+Studio';"
+            class="portfolio-img w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/25 to-transparent p-6 flex flex-col justify-end">
+            <span class="text-[11px] uppercase tracking-widest text-brass font-bold">Modular Kitchen</span>
+            <h3 class="font-serif text-2xl font-semibold text-white mt-1">Soft-Touch Matte Modular Kitchen</h3>
+            <p class="text-xs text-white/75 mt-1">Soft-Close Tandem Drawers, Quartz Countertop & Under-Cabinet LED</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="portfolio-card group relative rounded-4xl overflow-hidden bg-charcoalSoft border border-white/10 aspect-[4/3.4]" data-category="commercial">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85"
+            alt="Fine Dining Restaurant & Hospitality Interior"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x680/2B2A29/FAF9F6?text=Hospitality+%26+Restaurant';"
+            class="portfolio-img w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/25 to-transparent p-6 flex flex-col justify-end">
+            <span class="text-[11px] uppercase tracking-widest text-brass font-bold">Hospitality & Retail</span>
+            <h3 class="font-serif text-2xl font-semibold text-white mt-1">Boutique Restaurant & Lounge</h3>
+            <p class="text-xs text-white/75 mt-1">Bespoke Ceiling Art, Mood Lighting & Custom Booth Seating</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="portfolio-card group relative rounded-4xl overflow-hidden bg-charcoalSoft border border-white/10 aspect-[4/3.4]" data-category="walls">
+          <img
+            src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=85"
+            alt="Customized 3D Wallpaper & Feature Wall"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x680/2B2A29/FAF9F6?text=3D+Customized+Wallpapers';"
+            class="portfolio-img w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/25 to-transparent p-6 flex flex-col justify-end">
+            <span class="text-[11px] uppercase tracking-widest text-brass font-bold">Wall Decor</span>
+            <h3 class="font-serif text-2xl font-semibold text-white mt-1">3D Customized Designer Wall</h3>
+            <p class="text-xs text-white/75 mt-1">High-Resolution Printed Wallpapers & Textured 3D Wall Art</p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="portfolio-card group relative rounded-4xl overflow-hidden bg-charcoalSoft border border-white/10 aspect-[4/3.4]" data-category="walls">
+          <img
+            src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=900&q=85"
+            alt="Premium Wooden Flooring Installation"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x680/2B2A29/FAF9F6?text=Wooden+%26+Vinyl+Flooring';"
+            class="portfolio-img w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/25 to-transparent p-6 flex flex-col justify-end">
+            <span class="text-[11px] uppercase tracking-widest text-brass font-bold">Flooring Solutions</span>
+            <h3 class="font-serif text-2xl font-semibold text-white mt-1">Warm Oak Wooden Flooring</h3>
+            <p class="text-xs text-white/75 mt-1">Scratch-Resistant Wooden Planks, PVC & Artificial Turf</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VERIFIED REPUTATION & CLIENT TESTIMONIALS                             -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-alabaster">
+    <div class="max-w-7xl mx-auto">
+      
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 mb-14">
+        <div class="space-y-3 max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Client Trust & Ratings</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal">
+            Trusted Across Patna for Professionalism & Timely Handover
+          </h2>
+        </div>
+
+        <!-- Platform Rating Badges -->
+        <div class="flex flex-wrap gap-4">
+          <div class="bg-white rounded-3xl px-6 py-4 border border-stoneBorder shadow-card flex items-center gap-4">
+            <div class="w-11 h-11 rounded-2xl bg-brass/15 text-brass font-serif text-xl font-bold flex items-center justify-center">
+              4.7
+            </div>
+            <div>
+              <div class="text-sm font-bold text-charcoal">Justdial Rating</div>
+              <div class="text-xs text-brass tracking-wider">★★★★★ Verified Reviews</div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-3xl px-6 py-4 border border-stoneBorder shadow-card flex items-center gap-4">
+            <div class="w-11 h-11 rounded-2xl bg-brass/15 text-brass font-serif text-xl font-bold flex items-center justify-center">
+              4.5
+            </div>
+            <div>
+              <div class="text-sm font-bold text-charcoal">IndiaMART Trust</div>
+              <div class="text-xs text-brass tracking-wider">★★★★★ Verified Supplier</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <div class="bg-white rounded-4xl p-7 border border-stoneBorder shadow-card space-y-4">
+          <div class="text-brass text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-charcoal/80 leading-relaxed italic">
+            "Mr. Priyatosh and the Bharti Creatives team transformed our 3BHK flat in Kankarbagh seamlessly. Their 3D design clarity beforehand and technical guidance on false ceiling and modular kitchen finishes saved us both time and budget."
+          </p>
+          <div class="pt-3 border-t border-stoneBorder">
+            <div class="font-semibold text-sm text-charcoal">Residential Client</div>
+            <div class="text-xs text-charcoal/60">Kankarbagh, Patna</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-4xl p-7 border border-stoneBorder shadow-card space-y-4">
+          <div class="text-brass text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-charcoal/80 leading-relaxed italic">
+            "We hired Bharti Creatives for our commercial showroom and office interiors. Their customized 3D wallpaper work, wooden flooring, and disciplined project timeline exceeded expectations. Highly professional execution."
+          </p>
+          <div class="pt-3 border-t border-stoneBorder">
+            <div class="font-semibold text-sm text-charcoal">Commercial Showroom Owner</div>
+            <div class="text-xs text-charcoal/60">Patna, Bihar</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-4xl p-7 border border-stoneBorder shadow-card space-y-4">
+          <div class="text-brass text-sm tracking-widest">★★★★★</div>
+          <p class="text-sm text-charcoal/80 leading-relaxed italic">
+            "From selecting printed designer wallpapers to final POP ceiling lighting, every detail was handled with care. One of the most reliable turnkey interior firms in Patna."
+          </p>
+          <div class="pt-3 border-t border-stoneBorder">
+            <div class="font-semibold text-sm text-charcoal">Homeowner</div>
+            <div class="text-xs text-charcoal/60">Boring Road, Patna</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE WHATSAPP PROJECT INQUIRY BUILDER                          -->
+  <!-- ===================================================================== -->
+  <section id="quote" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto">
+      <div class="bg-sand rounded-[2.5rem] p-7 sm:p-12 border border-stoneBorder shadow-soft">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <div class="lg:col-span-5 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass">Direct Consultation</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal leading-tight">
+              Start Your Project on WhatsApp
+            </h2>
+            <p class="text-sm text-charcoal/75 leading-relaxed">
+              Select your project requirement and location below to send a pre-formatted inquiry directly to <strong class="text-charcoal">+91 93341 21740</strong> for a prompt callback and site visit schedule.
+            </p>
+            <div class="pt-2 flex items-center gap-3 text-xs font-semibold text-charcoal/80">
+              <span class="w-2.5 h-2.5 rounded-full bg-whatsapp"></span>
+              <span>Typically responds promptly during studio hours</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="whatsapp-quote-form" class="bg-white rounded-3xl p-6 sm:p-8 border border-stoneBorder space-y-5 shadow-card">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-charcoal/70 mb-2">
+                    Your Name
+                  </label>
+                  <input
+                    type="text"
+                    id="client-name"
+                    placeholder="e.g., Rahul Sharma"
+                    class="w-full px-4 py-3 rounded-2xl bg-alabaster border border-stoneBorder text-sm text-charcoal focus:outline-none focus:border-brass transition-colors"
+                  />
+                </div>
+                <div>
+                  <label for="project-city" class="block text-xs font-semibold uppercase tracking-wider text-charcoal/70 mb-2">
+                    City / Region
+                  </label>
+                  <select
+                    id="project-city"
+                    class="w-full px-4 py-3 rounded-2xl bg-alabaster border border-stoneBorder text-sm text-charcoal focus:outline-none focus:border-brass transition-colors"
+                  >
+                    <option value="Patna">Patna, Bihar</option>
+                    <option value="Bihar (Other City)">Bihar (Other City)</option>
+                    <option value="Jharkhand">Jharkhand</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="service-type" class="block text-xs font-semibold uppercase tracking-wider text-charcoal/70 mb-2">
+                    Project Category
+                  </label>
+                  <select
+                    id="service-type"
+                    class="w-full px-4 py-3 rounded-2xl bg-alabaster border border-stoneBorder text-sm text-charcoal focus:outline-none focus:border-brass transition-colors"
+                  >
+                    <option value="Full Residential Apartment / Flat Interior">Residential Flat / Home</option>
+                    <option value="Commercial Office / Retail Showroom">Office / Retail Showroom</option>
+                    <option value="Restaurant / Salon / Hotel / Hospital">Restaurant / Salon / Hotel / Hospital</option>
+                    <option value="Modular Kitchen & POP False Ceiling">Modular Kitchen & POP Ceiling</option>
+                    <option value="3D Customized Wallpaper & Wall Painting">3D Wallpaper & Wall Painting</option>
+                    <option value="Wooden / Vinyl / PVC / Turf Flooring">Wooden / Vinyl / PVC / Turf Flooring</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="approx-area" class="block text-xs font-semibold uppercase tracking-wider text-charcoal/70 mb-2">
+                    Approx. Area / Scope
+                  </label>
+                  <input
+                    type="text"
+                    id="approx-area"
+                    placeholder="e.g., 1400 sq.ft / 3BHK"
+                    class="w-full px-4 py-3 rounded-2xl bg-alabaster border border-stoneBorder text-sm text-charcoal focus:outline-none focus:border-brass transition-colors"
+                  />
+                </div>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full inline-flex items-center justify-center gap-3 bg-whatsapp hover:bg-whatsappDark text-white font-semibold py-4 px-6 rounded-2xl shadow-glow transition-all duration-300 text-sm sm:text-base"
+              >
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+                </svg>
+                <span>Send Inquiry via WhatsApp (+91 93341 21740)</span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- STUDIO LOCATIONS & FOOTER                                             -->
+  <!-- ===================================================================== -->
+  <footer id="contact" class="bg-charcoal text-alabaster pt-16 pb-24 sm:pb-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Brand Summary -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="font-serif text-3xl font-bold tracking-tight text-white">
+            BHARTI CREATIVES
+          </div>
+          <p class="text-sm text-white/70 leading-relaxed">
+            Premier residential & commercial interior design studio led by <strong class="text-white">Mr. Priyatosh</strong>. Delivering turnkey interiors, 3D customized wallpapers, modular kitchens, false ceilings, and premium flooring across Patna, Bihar & Jharkhand.
+          </p>
+          <div class="pt-2">
+            <a
+              href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20connect%20with%20your%20team."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2.5 bg-whatsapp hover:bg-whatsappDark text-white text-sm font-semibold px-5 py-3 rounded-2xl transition-colors"
+            >
+              <span>WhatsApp: +91 93341 21740</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Studio Address 1 -->
+        <div class="lg:col-span-4 space-y-3">
+          <span class="text-xs font-bold uppercase tracking-widest text-brass">Primary Studio</span>
+          <h3 class="font-serif text-xl font-semibold text-white">Kankarbagh Main Road</h3>
+          <p class="text-sm text-white/75 leading-relaxed">
+            Shop No. 4 & 5, Gokul Plaza,<br />
+            Kankarbagh Main Road,<br />
+            Patna, Bihar
+          </p>
+          <a
+            href="https://maps.google.com/?q=Gokul+Plaza+Kankarbagh+Main+Road+Patna+Bihar"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block text-xs font-semibold text-brass hover:underline pt-1"
+          >
+            View on Google Maps →
+          </a>
+        </div>
+
+        <!-- Studio Address 2 & Service Areas -->
+        <div class="lg:col-span-4 space-y-3">
+          <span class="text-xs font-bold uppercase tracking-widest text-brass">Branch & Coverage</span>
+          <h3 class="font-serif text-xl font-semibold text-white">Housing Colony Office</h3>
+          <p class="text-sm text-white/75 leading-relaxed">
+            C/9, Housing Colony,<br />
+            Kankarbagh, Patna, Bihar
+          </p>
+          <p class="text-xs text-white/60 pt-2">
+            <strong class="text-white/85">Service Regions:</strong> Patna, All Districts of Bihar & Jharkhand.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/55">
+        <p>© <span id="current-year"></span> Bharti Creatives, Patna. All rights reserved.</p>
+        <p>Proprietor: Mr. Priyatosh • Direct WhatsApp & Call: <a href="tel:+919334121740" class="text-white hover:text-brass">+91 93341 21740</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING WHATSAPP BUTTON (BOTTOM RIGHT)                               -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3 group">
+    <!-- Hover / Desktop Tooltip Pill -->
+    <a
+      href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20interior%20design%20services."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="hidden sm:inline-flex items-center gap-2 bg-charcoal/95 backdrop-blur-md text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg border border-white/10 opacity-95 group-hover:opacity-100 transition-all"
+    >
+      <span class="w-2 h-2 rounded-full bg-whatsapp animate-pulse"></span>
+      <span>Chat on WhatsApp</span>
+    </a>
+
+    <!-- Circular Pulse WhatsApp Button -->
+    <a
+      href="https://wa.me/919334121740?text=Hello%20Bharti%20Creatives%2C%20I%20would%20like%20to%20inquire%20about%20interior%20design%20services."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Bharti Creatives on WhatsApp"
+      class="wa-pulse relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-whatsapp hover:bg-whatsappDark text-white flex items-center justify-center shadow-glow transition-transform duration-300 hover:scale-105"
+    >
+      <svg class="w-7 h-7 sm:w-8 sm:h-8 fill-current" viewBox="0 0 24 24">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0 0 12.031 2zm5.822 14.274c-.246.693-1.432 1.325-1.986 1.408-.509.076-1.153.108-1.861-.117-.429-.136-.979-.318-1.685-.623-2.966-1.281-4.903-4.267-5.051-4.464-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.049.911 2.197.074.148.123.321.025.518-.099.197-.148.321-.296.493-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.645 2.046 1.131 1.008 2.084 1.32 2.38 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.724.813 2.02.961.296.148.493.222.566.345.074.124.074.715-.172 1.408z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT                                                -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set current year in footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Navbar scroll shadow & glass enhancement
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 24) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+
+      // Mobile Menu Drawer Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          iconOpen.classList.add('hidden');
+          iconClose.classList.remove('hidden');
+        } else {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+      }
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) {
+            toggleMobileMenu();
+          }
+        });
+      });
+
+      // Portfolio Category Filter
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-brass', 'text-white');
+            b.classList.add('bg-white/10', 'text-white/80');
+          });
+          btn.classList.remove('bg-white/10', 'text-white/80');
+          btn.classList.add('bg-brass', 'text-white');
+
+          portfolioCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (selected === 'all' || category === selected) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Interactive WhatsApp Inquiry Builder
+      const quoteForm = document.getElementById('whatsapp-quote-form');
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('client-name').value.trim();
+          const city = document.getElementById('project-city').value;
+          const service = document.getElementById('service-type').value;
+          const area = document.getElementById('approx-area').value.trim();
+
+          let message = `Hello Bharti Creatives (Mr. Priyatosh), I would like to inquire about interior design services.\n\n`;
+          if (name) message += `• Name: ${name}\n`;
+          message += `• Project Type: ${service}\n`;
+          message += `• Location: ${city}\n`;
+          if (area) message += `• Approx. Size/Scope: ${area}\n`;
+          message += `\nPlease share details on consultation & next steps.`;
+
+          const waUrl = `https://wa.me/919334121740?text=${encodeURIComponent(message)}`;
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
